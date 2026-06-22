@@ -1,0 +1,22 @@
+{
+  "id": "task-add-10-json-microprojects",
+  "title": "Add 10 new JSON microprojects",
+  "type": "content",
+  "priority": "medium",
+  "instructions": "Добавить 10 новых JSON-микропроектов в src/data/microprojects без изменения архитектуры.",
+  "targetFiles": [
+    "src/data/microprojects/business-ideas.json",
+    "src/data/microprojects/calculators.json",
+    "src/data/microprojects/checklists.json",
+    "src/data/microprojects/directories.json",
+    "src/data/microprojects/document-generators.json"
+  ],
+  "acceptanceCriteria": [
+    "Добавлено ровно 10 новых микропроектов.",
+    "Изменения ограничены JSON-файлами в src/data/microprojects.",
+    "Архитектура приложения, компоненты и маршруты не изменены.",
+    "JSON остается валидным и сборка проекта проходит успешно."
+  ],
+  "createdAt": "2026-06-22T00:00:00.000Z"
+}
+

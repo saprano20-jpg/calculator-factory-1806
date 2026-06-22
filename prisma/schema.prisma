@@ -1,0 +1,58 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Difficulty {
+  LOW
+  MEDIUM
+  HIGH
+}
+
+enum ExperienceLevel {
+  BEGINNER
+  BASIC
+  PRO
+}
+
+model BusinessIdea {
+  id                String          @id @default(cuid())
+  slug              String          @unique
+  title             String
+  description       String
+  investmentMin     Int
+  investmentMax     Int
+  paybackMonthsMin  Int
+  paybackMonthsMax  Int
+  profitMonthlyMin  Int
+  profitMonthlyMax  Int
+  risks             String
+  difficulty        Difficulty
+  category          String
+  experienceLevel   ExperienceLevel @default(BEGINNER)
+  hoursPerWeekMin   Int             @default(10)
+  online            Boolean         @default(false)
+  createdAt         DateTime        @default(now())
+  updatedAt         DateTime        @updatedAt
+
+  @@index([category])
+  @@index([investmentMin, investmentMax])
+}
+
+model Lead {
+  id           String   @id @default(cuid())
+  email        String
+  source       String?
+  budget       Int?
+  country      String?
+  city         String?
+  experience   String?
+  hoursPerWeek Int?
+  createdAt    DateTime @default(now())
+
+  @@index([email])
+}

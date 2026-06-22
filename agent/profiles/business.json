@@ -1,0 +1,40 @@
+{
+  "id": "business",
+  "label": "Business Microprojects Factory",
+  "packageName": "business-microprojects-factory",
+  "siteTitle": "Business Microprojects Factory",
+  "siteDescription": "A focused microsite for business ideas, simple planning pages and operator-friendly microprojects.",
+  "fallbackSiteUrl": "https://business-microprojects-factory.netlify.app",
+  "keepDataFiles": [
+    "business-ideas.json",
+    "calculators.json",
+    "checklists.json",
+    "directories.json",
+    "document-generators.json"
+  ],
+  "filterKeywords": [
+    "business",
+    "profit",
+    "margin",
+    "markup",
+    "invoice",
+    "service",
+    "client",
+    "launch",
+    "proposal",
+    "brief",
+    "saas",
+    "marketplace",
+    "finance"
+  ],
+  "primaryRoutes": [
+    "/",
+    "/catalog",
+    "/projects",
+    "/tools"
+  ],
+  "notes": [
+    "Keeps business-oriented microprojects across data files.",
+    "Related items are repaired to point only to kept slugs."
+  ]
+}

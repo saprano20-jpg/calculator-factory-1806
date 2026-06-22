@@ -1,0 +1,184 @@
+{
+  "name": "AI Developer Agent Telegram Commands",
+  "nodes": [
+    {
+      "parameters": {
+        "updates": [
+          "message"
+        ]
+      },
+      "id": "telegram-trigger",
+      "name": "Telegram Trigger",
+      "type": "n8n-nodes-base.telegramTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        -820,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{ $json.message?.text || '' }}",
+              "operation": "startsWith",
+              "value2": "/agent"
+            }
+          ]
+        }
+      },
+      "id": "is-agent-command",
+      "name": "Check /agent Command",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [
+        -560,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const text = $json.message?.text || '';\nconst chatId = $json.message?.chat?.id;\nreturn [{\n  json: {\n    chatId,\n    commandText: text,\n    commandBase64: Buffer.from(text, 'utf8').toString('base64')\n  }\n}];"
+      },
+      "id": "prepare-command",
+      "name": "Prepare Safe Command",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -300,
+        -80
+      ]
+    },
+    {
+      "parameters": {
+        "command": "={{ 'npm.cmd run agent:telegram -- --base64=' + $json.commandBase64 }}"
+      },
+      "id": "execute-agent-command",
+      "name": "Execute Command",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        -40,
+        -80
+      ],
+      "continueOnFail": true,
+      "notes": "Local n8n mode only. Telegram text is base64-encoded before reaching the shell; the TypeScript parser still validates the command allowlist."
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $('Prepare Safe Command').item.json.chatId || $env.TELEGRAM_CHAT_ID }}",
+        "text": "={{ ($json.stdout || '').includes('Telegram delivery: sent') ? 'Agent handled Telegram delivery.' : ($json.stdout || $json.stderr || 'Agent command finished without output.') }}",
+        "additionalFields": {}
+      },
+      "id": "telegram-send-result",
+      "name": "Telegram Send Message",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        220,
+        -80
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "error-handler",
+      "name": "Error Handler",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        -40,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $env.TELEGRAM_CHAT_ID }}",
+        "text": "={{ 'Agent workflow error: ' + ($json.execution?.error?.message || JSON.stringify($json)) }}",
+        "additionalFields": {}
+      },
+      "id": "telegram-send-error",
+      "name": "Telegram Send Error",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        220,
+        220
+      ]
+    }
+  ],
+  "connections": {
+    "Telegram Trigger": {
+      "main": [
+        [
+          {
+            "node": "Check /agent Command",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check /agent Command": {
+      "main": [
+        [
+          {
+            "node": "Prepare Safe Command",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    },
+    "Prepare Safe Command": {
+      "main": [
+        [
+          {
+            "node": "Execute Command",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Execute Command": {
+      "main": [
+        [
+          {
+            "node": "Telegram Send Message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Error Handler": {
+      "main": [
+        [
+          {
+            "node": "Telegram Send Error",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "staticData": null,
+  "tags": [
+    {
+      "name": "ai-agent"
+    },
+    {
+      "name": "telegram"
+    }
+  ],
+  "triggerCount": 1,
+  "updatedAt": "2026-06-22T00:00:00.000Z",
+  "versionId": "telegram-command-template"
+}

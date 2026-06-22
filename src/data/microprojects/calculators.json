@@ -1,0 +1,3522 @@
+[
+  {
+    "slug": "calorie-calculator",
+    "title": "Калькулятор калорий",
+    "description": "Расчет дневной нормы калорий по весу, росту, возрасту, полу и уровню активности.",
+    "projectType": "calculator",
+    "category": "calculators",
+    "tags": [
+      "health",
+      "fitness",
+      "calculator"
+    ],
+    "seoTitle": "Калькулятор калорий онлайн: расчет дневной нормы",
+    "seoDescription": "Бесплатный калькулятор калорий: рассчитайте дневную норму по росту, весу, возрасту и активности.",
+    "keywords": [
+      "калькулятор калорий",
+      "норма калорий",
+      "расчет калорий"
+    ],
+    "contentBlocks": [
+      {
+        "type": "fit",
+        "title": "Кому подойдет",
+        "items": [
+          "Тем, кто планирует питание.",
+          "Фитнес-тренерам и нутрициологам.",
+          "Пользователям, которым нужна быстрая оценка нормы."
+        ]
+      },
+      {
+        "type": "usage",
+        "title": "Как использовать",
+        "items": [
+          "Введите вес, рост и возраст.",
+          "Выберите пол и активность.",
+          "Используйте результат как стартовую оценку, а не медицинскую норму."
+        ]
+      },
+      {
+        "type": "solution",
+        "title": "Как решает задачу",
+        "items": [
+          "Дает быстрый ориентир по дневной калорийности.",
+          "Помогает подготовить план питания.",
+          "Подводит к PDF-шаблону трекера питания."
+        ]
+      }
+    ],
+    "tool": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "weight",
+          "inputType": "number",
+          "label": "Вес, кг",
+          "min": 35,
+          "max": 250,
+          "defaultValue": 75
+        },
+        {
+          "name": "height",
+          "inputType": "number",
+          "label": "Рост, см",
+          "min": 120,
+          "max": 230,
+          "defaultValue": 175
+        },
+        {
+          "name": "age",
+          "inputType": "number",
+          "label": "Возраст",
+          "min": 14,
+          "max": 90,
+          "defaultValue": 32
+        },
+        {
+          "name": "sexFactor",
+          "inputType": "select",
+          "label": "Пол",
+          "defaultValue": 5,
+          "options": [
+            {
+              "label": "Мужской",
+              "value": 5
+            },
+            {
+              "label": "Женский",
+              "value": -161
+            }
+          ]
+        },
+        {
+          "name": "activity",
+          "inputType": "select",
+          "label": "Активность",
+          "defaultValue": 1.375,
+          "options": [
+            {
+              "label": "Низкая",
+              "value": 1.2
+            },
+            {
+              "label": "Средняя",
+              "value": 1.375
+            },
+            {
+              "label": "Высокая",
+              "value": 1.55
+            }
+          ]
+        }
+      ],
+      "formula": "(10 * weight + 6.25 * height - 5 * age + sexFactor) * activity",
+      "resultText": "Ориентировочная дневная норма: {result} ккал.",
+      "resultFormat": "integer"
+    },
+    "monetization": {
+      "adSlot": true,
+      "affiliate": true,
+      "paidPdf": true,
+      "donation": true,
+      "telegramCta": true
+    },
+    "affiliateLinks": [
+      {
+        "label": "Трекер питания",
+        "url": "https://t.me/hubnovamedia",
+        "description": "Партнерский слот для приложения питания или фитнес-программы."
+      }
+    ],
+    "pdfProduct": {
+      "title": "PDF-трекер питания",
+      "description": "План калорий, таблица приемов пищи и недельный трекер.",
+      "price": 5,
+      "currency": "USD",
+      "cta": "Скачать PDF-версию"
+    },
+    "faq": [
+      {
+        "question": "Это медицинская рекомендация?",
+        "answer": "Нет, это ориентировочный расчет для планирования питания."
+      }
+    ],
+    "relatedItems": [
+      "bmi-calculator",
+      "protein-calculator",
+      "loan-payment-calculator"
+    ]
+  },
+  {
+    "slug": "bmi-calculator",
+    "title": "Калькулятор ИМТ",
+    "description": "Простой расчет индекса массы тела по росту и весу с пояснением результата.",
+    "projectType": "calculator",
+    "category": "calculators",
+    "tags": [
+      "health",
+      "fitness",
+      "calculator"
+    ],
+    "seoTitle": "Калькулятор ИМТ онлайн: индекс массы тела",
+    "seoDescription": "Рассчитайте индекс массы тела по росту и весу и получите краткое пояснение результата.",
+    "keywords": [
+      "калькулятор имт",
+      "индекс массы тела",
+      "расчет имт"
+    ],
+    "contentBlocks": [
+      {
+        "type": "fit",
+        "title": "Кому подойдет",
+        "items": [
+          "Пользователям, которым нужен быстрый ориентир.",
+          "Фитнес-страницам и блогам.",
+          "Проектам о здоровье и привычках."
+        ]
+      },
+      {
+        "type": "usage",
+        "title": "Как использовать",
+        "items": [
+          "Введите вес и рост.",
+          "Получите индекс.",
+          "Сравните результат с общими диапазонами."
+        ]
+      },
+      {
+        "type": "solution",
+        "title": "Как решает задачу",
+        "items": [
+          "Упрощает первичную самооценку.",
+          "Создает SEO-страницу с высокой частотностью.",
+          "Ведет к PDF-трекеру привычек."
+        ]
+      }
+    ],
+    "tool": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "weight",
+          "inputType": "number",
+          "label": "Вес, кг",
+          "min": 30,
+          "max": 250,
+          "defaultValue": 75
+        },
+        {
+          "name": "height",
+          "inputType": "number",
+          "label": "Рост, см",
+          "min": 120,
+          "max": 230,
+          "defaultValue": 175
+        }
+      ],
+      "formula": "weight / ((height / 100) * (height / 100))",
+      "resultText": "Ваш ИМТ: {result}.",
+      "resultFormat": "decimal"
+    },
+    "monetization": {
+      "adSlot": true,
+      "affiliate": true,
+      "paidPdf": true,
+      "donation": true,
+      "telegramCta": true
+    },
+    "affiliateLinks": [
+      {
+        "label": "План привычек",
+        "url": "https://t.me/hubnovamedia",
+        "description": "Партнерский слот для wellness-продукта."
+      }
+    ],
+    "pdfProduct": {
+      "title": "PDF-трекер здоровья",
+      "description": "Таблица веса, привычек, замеров и целей на месяц.",
+      "price": 5,
+      "currency": "USD",
+      "cta": "Скачать PDF-версию"
+    },
+    "faq": [
+      {
+        "question": "Достаточно ли ИМТ для оценки здоровья?",
+        "answer": "Нет, ИМТ не учитывает состав тела и не заменяет консультацию специалиста."
+      }
+    ],
+    "relatedItems": [
+      "calorie-calculator",
+      "protein-calculator",
+      "loan-payment-calculator"
+    ]
+  },
+  {
+    "slug": "protein-calculator",
+    "title": "Калькулятор белка",
+    "description": "Расчет дневной нормы белка по весу и цели: поддержание, снижение веса или набор мышц.",
+    "projectType": "calculator",
+    "category": "calculators",
+    "tags": [
+      "health",
+      "fitness",
+      "nutrition"
+    ],
+    "seoTitle": "Калькулятор белка: дневная норма по весу и цели",
+    "seoDescription": "Рассчитайте дневную норму белка для поддержания формы, снижения веса или набора мышц.",
+    "keywords": [
+      "калькулятор белка",
+      "норма белка",
+      "белок в день"
+    ],
+    "contentBlocks": [
+      {
+        "type": "fit",
+        "title": "Кому подойдет",
+        "items": [
+          "Тем, кто считает питание.",
+          "Фитнес-энтузиастам.",
+          "Авторам wellness-микросайтов."
+        ]
+      },
+      {
+        "type": "usage",
+        "title": "Как использовать",
+        "items": [
+          "Введите вес.",
+          "Выберите цель.",
+          "Сверьте результат с вашим рационом."
+        ]
+      },
+      {
+        "type": "solution",
+        "title": "Как решает задачу",
+        "items": [
+          "Дает ориентир по белку.",
+          "Помогает собрать рацион.",
+          "Подводит к PDF-шаблону меню."
+        ]
+      }
+    ],
+    "tool": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "weight",
+          "inputType": "number",
+          "label": "Вес, кг",
+          "min": 35,
+          "max": 250,
+          "defaultValue": 75
+        },
+        {
+          "name": "coefficient",
+          "inputType": "select",
+          "label": "Цель",
+          "defaultValue": 1.6,
+          "options": [
+            {
+              "label": "Поддержание",
+              "value": 1.2
+            },
+            {
+              "label": "Снижение веса",
+              "value": 1.6
+            },
+            {
+              "label": "Набор мышц",
+              "value": 2
+            }
+          ]
+        }
+      ],
+      "formula": "weight * coefficient",
+      "resultText": "Ориентировочная дневная норма белка: {result} г.",
+      "resultFormat": "integer"
+    },
+    "monetization": {
+      "adSlot": true,
+      "affiliate": true,
+      "paidPdf": true,
+      "donation": true,
+      "telegramCta": true
+    },
+    "affiliateLinks": [
+      {
+        "label": "Меню на неделю",
+        "url": "https://t.me/hubnovamedia",
+        "description": "Партнерский слот для нутрициолога или приложения."
+      }
+    ],
+    "pdfProduct": {
+      "title": "PDF-меню с расчетом белка",
+      "description": "Шаблон меню, список продуктов и трекер белка.",
+      "price": 5,
+      "currency": "USD",
+      "cta": "Скачать PDF-версию"
+    },
+    "faq": [
+      {
+        "question": "Можно ли считать результат точной нормой?",
+        "answer": "Нет, это ориентир. Индивидуальные ограничения лучше обсуждать со специалистом."
+      }
+    ],
+    "relatedItems": [
+      "calorie-calculator",
+      "bmi-calculator",
+      "loan-payment-calculator"
+    ]
+  },
+  {
+    "slug": "loan-payment-calculator",
+    "title": "Калькулятор кредита",
+    "description": "Расчет примерного ежемесячного платежа по сумме кредита, ставке и сроку.",
+    "projectType": "calculator",
+    "category": "calculators",
+    "tags": [
+      "finance",
+      "loan",
+      "calculator"
+    ],
+    "seoTitle": "Калькулятор кредита онлайн: ежемесячный платеж",
+    "seoDescription": "Рассчитайте примерный ежемесячный платеж по кредиту с учетом суммы, срока и годовой ставки.",
+    "keywords": [
+      "калькулятор кредита",
+      "ежемесячный платеж",
+      "расчет кредита"
+    ],
+    "contentBlocks": [
+      {
+        "type": "fit",
+        "title": "Кому подойдет",
+        "items": [
+          "Пользователям, которые сравнивают кредитные сценарии.",
+          "Финансовым блогам и микросайтам.",
+          "Предпринимателям, считающим заем на запуск."
+        ]
+      },
+      {
+        "type": "usage",
+        "title": "Как использовать",
+        "items": [
+          "Введите сумму, ставку и срок.",
+          "Сравните платеж с вашим бюджетом.",
+          "Заложите запас на комиссии и страховки."
+        ]
+      },
+      {
+        "type": "solution",
+        "title": "Как решает задачу",
+        "items": [
+          "Показывает нагрузку на месяц.",
+          "Помогает не брать неподъемный заем.",
+          "Ведет к PDF-финмодели проекта."
+        ]
+      }
+    ],
+    "tool": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "amount",
+          "inputType": "number",
+          "label": "Сумма кредита",
+          "min": 1000,
+          "max": 10000000,
+          "defaultValue": 500000
+        },
+        {
+          "name": "rate",
+          "inputType": "number",
+          "label": "Ставка, % годовых",
+          "min": 0.1,
+          "max": 80,
+          "defaultValue": 18
+        },
+        {
+          "name": "months",
+          "inputType": "number",
+          "label": "Срок, месяцев",
+          "min": 1,
+          "max": 360,
+          "defaultValue": 36
+        }
+      ],
+      "formula": "amount * ((rate / 1200) * Math.pow(1 + rate / 1200, months)) / (Math.pow(1 + rate / 1200, months) - 1)",
+      "resultText": "Примерный ежемесячный платеж: {result}.",
+      "resultFormat": "money"
+    },
+    "monetization": {
+      "adSlot": true,
+      "affiliate": true,
+      "paidPdf": true,
+      "donation": true,
+      "telegramCta": true
+    },
+    "affiliateLinks": [
+      {
+        "label": "Финансовая модель",
+        "url": "https://t.me/hubnovamedia",
+        "description": "Партнерский слот для банковского оффера или финпланера."
+      }
+    ],
+    "pdfProduct": {
+      "title": "PDF-финмодель кредита",
+      "description": "Сценарии платежей, долговая нагрузка и чек-лист перед заемом.",
+      "price": 7,
+      "currency": "USD",
+      "cta": "Скачать PDF-версию"
+    },
+    "faq": [
+      {
+        "question": "Это точный банковский расчет?",
+        "answer": "Нет, итоговый платеж зависит от условий банка, комиссий и страховок."
+      }
+    ],
+    "relatedItems": [
+      "small-business-profit-calculator",
+      "calorie-calculator",
+      "bmi-calculator"
+    ]
+  },
+  {
+    "slug": "small-business-profit-calculator",
+    "title": "Калькулятор прибыли малого бизнеса",
+    "description": "Быстрый расчет операционной прибыли по выручке, переменным расходам, фиксированным затратам, налогам и зарплате владельца.",
+    "projectType": "calculator",
+    "category": "calculators",
+    "tags": [
+      "business",
+      "finance",
+      "calculator"
+    ],
+    "seoTitle": "Калькулятор прибыли малого бизнеса: выручка и расходы",
+    "seoDescription": "Посчитайте примерную прибыль малого бизнеса: выручка, расходы, налоги, зарплата владельца и остаток.",
+    "keywords": [
+      "калькулятор прибыли",
+      "прибыль малого бизнеса",
+      "расчет бизнеса"
+    ],
+    "contentBlocks": [
+      {
+        "type": "fit",
+        "title": "Кому подойдет",
+        "items": [
+          "Предпринимателям на старте.",
+          "Тем, кто проверяет идею перед запуском.",
+          "SEO-страницам бизнес-каталогов."
+        ]
+      },
+      {
+        "type": "usage",
+        "title": "Как использовать",
+        "items": [
+          "Введите месячную выручку.",
+          "Добавьте переменные и фиксированные расходы.",
+          "Заложите налоги и зарплату владельца."
+        ]
+      },
+      {
+        "type": "solution",
+        "title": "Как решает задачу",
+        "items": [
+          "Показывает реалистичный остаток.",
+          "Помогает быстро отсеять слабую идею.",
+          "Подводит к PDF-плану запуска."
+        ]
+      }
+    ],
+    "tool": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "revenue",
+          "inputType": "number",
+          "label": "Выручка в месяц",
+          "min": 0,
+          "max": 100000000,
+          "defaultValue": 500000
+        },
+        {
+          "name": "variableCosts",
+          "inputType": "number",
+          "label": "Переменные расходы",
+          "min": 0,
+          "max": 100000000,
+          "defaultValue": 180000
+        },
+        {
+          "name": "fixedCosts",
+          "inputType": "number",
+          "label": "Фиксированные расходы",
+          "min": 0,
+          "max": 100000000,
+          "defaultValue": 120000
+        },
+        {
+          "name": "taxes",
+          "inputType": "number",
+          "label": "Налоги и комиссии",
+          "min": 0,
+          "max": 100000000,
+          "defaultValue": 40000
+        },
+        {
+          "name": "ownerSalary",
+          "inputType": "number",
+          "label": "Зарплата владельца",
+          "min": 0,
+          "max": 100000000,
+          "defaultValue": 70000
+        }
+      ],
+      "formula": "revenue - variableCosts - fixedCosts - taxes - ownerSalary",
+      "resultText": "Ориентировочная прибыль после основных расходов: {result}.",
+      "resultFormat": "money"
+    },
+    "monetization": {
+      "adSlot": true,
+      "affiliate": true,
+      "paidPdf": true,
+      "donation": true,
+      "telegramCta": true
+    },
+    "affiliateLinks": [
+      {
+        "label": "PDF-финмодель",
+        "url": "https://t.me/hubnovamedia",
+        "description": "Партнерский слот для учета, CRM или финансового шаблона."
+      }
+    ],
+    "pdfProduct": {
+      "title": "PDF-финмодель малого бизнеса",
+      "description": "Расходы, выручка, прибыль, точка безубыточности и сценарии.",
+      "price": 9,
+      "currency": "USD",
+      "cta": "Скачать PDF-версию"
+    },
+    "faq": [
+      {
+        "question": "Что делать, если результат отрицательный?",
+        "answer": "Проверить цену, объем продаж, постоянные расходы и возможность стартовать меньшей версией проекта."
+      }
+    ],
+    "relatedItems": [
+      "loan-payment-calculator",
+      "calorie-calculator",
+      "bmi-calculator"
+    ]
+  },
+  {
+    "slug": "vat-calculator",
+    "title": "Калькулятор НДС",
+    "description": "Быстрый расчет суммы НДС по базе и ставке для счета, сметы или коммерческого предложения.",
+    "projectType": "calculator",
+    "category": "calculators",
+    "tags": [
+      "finance",
+      "tax",
+      "calculator"
+    ],
+    "seoTitle": "Калькулятор НДС онлайн: быстрый расчет",
+    "seoDescription": "Быстрый расчет суммы НДС по базе и ставке для счета, сметы или коммерческого предложения.",
+    "keywords": [
+      "калькулятор ндс",
+      "расчет ндс",
+      "ндс онлайн"
+    ],
+    "contentBlocks": [
+      {
+        "type": "fit",
+        "title": "Кому подойдет",
+        "items": [
+          "Предпринимателям и специалистам, которым нужен быстрый расчет: проверка налога в цене и подготовка счета.",
+          "Авторам нишевых сайтов, каталогов и микросервисов.",
+          "Пользователям, которым нужен понятный результат без сложной таблицы."
+        ]
+      },
+      {
+        "type": "usage",
+        "title": "Как использовать",
+        "items": [
+          "Введите исходные значения в поля калькулятора.",
+          "Проверьте результат и при необходимости сравните несколько сценариев.",
+          "Используйте расчет как ориентир, а не как юридическую, финансовую или медицинскую рекомендацию."
+        ]
+      },
+      {
+        "type": "solution",
+        "title": "Как решает задачу",
+        "items": [
+          "показывает налоговую часть сделки до отправки документа клиенту",
+          "Снижает риск ошибки при первичной оценке.",
+          "Подводит к PDF-шаблону для сохранения и повторного использования расчета."
+        ]
+      }
+    ],
+    "monetization": {
+      "adSlot": true,
+      "affiliate": true,
+      "paidPdf": true,
+      "donation": true,
+      "telegramCta": true
+    },
+    "affiliateLinks": [
+      {
+        "label": "Шаблон расчета",
+        "url": "https://t.me/hubnovamedia",
+        "description": "Партнерский слот для сервиса, шаблона или консультации по теме: НДС."
+      }
+    ],
+    "pdfProduct": {
+      "title": "PDF-шаблон расчета НДС",
+      "description": "Мини-таблица для проверки НДС, суммы без налога и итоговой цены.",
+      "price": 5,
+      "currency": "USD",
+      "cta": "Скачать PDF-версию"
+    },
+    "faq": [
+      {
+        "question": "Можно ли считать результат точным расчетом?",
+        "answer": "Нет, это ориентировочный расчет для быстрой оценки. Для финальных решений проверьте исходные данные и условия вашей ситуации."
+      },
+      {
+        "question": "Можно ли использовать калькулятор для коммерческого предложения?",
+        "answer": "Да, результат удобно использовать как черновую оценку перед подготовкой счета, сметы или PDF-документа."
+      }
+    ],
+    "relatedItems": [
+      "small-business-profit-calculator",
+      "margin-calculator",
+      "markup-calculator"
+    ],
+    "tool": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "amount",
+          "inputType": "number",
+          "label": "Сумма без НДС",
+          "min": 1,
+          "max": 100000000,
+          "defaultValue": 100000
+        },
+        {
+          "name": "vatRate",
+          "inputType": "number",
+          "label": "Ставка НДС, %",
+          "min": 0,
+          "max": 30,
+          "defaultValue": 20
+        }
+      ],
+      "formula": "amount * vatRate / 100",
+      "resultText": "Сумма НДС: {result} руб.",
+      "resultFormat": "money"
+    },
+    "toolConfig": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "amount",
+          "inputType": "number",
+          "label": "Сумма без НДС",
+          "min": 1,
+          "max": 100000000,
+          "defaultValue": 100000
+        },
+        {
+          "name": "vatRate",
+          "inputType": "number",
+          "label": "Ставка НДС, %",
+          "min": 0,
+          "max": 30,
+          "defaultValue": 20
+        }
+      ],
+      "formula": "amount * vatRate / 100",
+      "resultText": "Сумма НДС: {result} руб.",
+      "resultFormat": "money"
+    }
+  },
+  {
+    "slug": "margin-calculator",
+    "title": "Калькулятор маржи",
+    "description": "Расчет маржи по выручке и себестоимости для товара, услуги или небольшого проекта.",
+    "projectType": "calculator",
+    "category": "calculators",
+    "tags": [
+      "finance",
+      "business",
+      "calculator"
+    ],
+    "seoTitle": "Калькулятор маржи онлайн: быстрый расчет",
+    "seoDescription": "Расчет маржи по выручке и себестоимости для товара, услуги или небольшого проекта.",
+    "keywords": [
+      "калькулятор маржи",
+      "маржа онлайн",
+      "расчет маржи"
+    ],
+    "contentBlocks": [
+      {
+        "type": "fit",
+        "title": "Кому подойдет",
+        "items": [
+          "Предпринимателям и специалистам, которым нужен быстрый расчет: оценка прибыльности продажи до запуска оффера.",
+          "Авторам нишевых сайтов, каталогов и микросервисов.",
+          "Пользователям, которым нужен понятный результат без сложной таблицы."
+        ]
+      },
+      {
+        "type": "usage",
+        "title": "Как использовать",
+        "items": [
+          "Введите исходные значения в поля калькулятора.",
+          "Проверьте результат и при необходимости сравните несколько сценариев.",
+          "Используйте расчет как ориентир, а не как юридическую, финансовую или медицинскую рекомендацию."
+        ]
+      },
+      {
+        "type": "solution",
+        "title": "Как решает задачу",
+        "items": [
+          "помогает понять, остается ли достаточная доля прибыли после себестоимости",
+          "Снижает риск ошибки при первичной оценке.",
+          "Подводит к PDF-шаблону для сохранения и повторного использования расчета."
+        ]
+      }
+    ],
+    "monetization": {
+      "adSlot": true,
+      "affiliate": true,
+      "paidPdf": true,
+      "donation": true,
+      "telegramCta": true
+    },
+    "affiliateLinks": [
+      {
+        "label": "Шаблон расчета",
+        "url": "https://t.me/hubnovamedia",
+        "description": "Партнерский слот для сервиса, шаблона или консультации по теме: маржи."
+      }
+    ],
+    "pdfProduct": {
+      "title": "PDF-шаблон расчета маржи",
+      "description": "Таблица маржи, себестоимости, цены и сценариев продаж.",
+      "price": 5,
+      "currency": "USD",
+      "cta": "Скачать PDF-версию"
+    },
+    "faq": [
+      {
+        "question": "Можно ли считать результат точным расчетом?",
+        "answer": "Нет, это ориентировочный расчет для быстрой оценки. Для финальных решений проверьте исходные данные и условия вашей ситуации."
+      },
+      {
+        "question": "Можно ли использовать калькулятор для коммерческого предложения?",
+        "answer": "Да, результат удобно использовать как черновую оценку перед подготовкой счета, сметы или PDF-документа."
+      }
+    ],
+    "relatedItems": [
+      "markup-calculator",
+      "vat-calculator",
+      "small-business-profit-calculator"
+    ],
+    "tool": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "revenue",
+          "inputType": "number",
+          "label": "Выручка",
+          "min": 1,
+          "max": 100000000,
+          "defaultValue": 120000
+        },
+        {
+          "name": "cost",
+          "inputType": "number",
+          "label": "Себестоимость",
+          "min": 0,
+          "max": 100000000,
+          "defaultValue": 75000
+        }
+      ],
+      "formula": "((revenue - cost) / revenue) * 100",
+      "resultText": "Маржа: {result}%.",
+      "resultFormat": "decimal"
+    },
+    "toolConfig": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "revenue",
+          "inputType": "number",
+          "label": "Выручка",
+          "min": 1,
+          "max": 100000000,
+          "defaultValue": 120000
+        },
+        {
+          "name": "cost",
+          "inputType": "number",
+          "label": "Себестоимость",
+          "min": 0,
+          "max": 100000000,
+          "defaultValue": 75000
+        }
+      ],
+      "formula": "((revenue - cost) / revenue) * 100",
+      "resultText": "Маржа: {result}%.",
+      "resultFormat": "decimal"
+    }
+  },
+  {
+    "slug": "markup-calculator",
+    "title": "Калькулятор наценки",
+    "description": "Расчет торговой наценки по себестоимости и цене продажи.",
+    "projectType": "calculator",
+    "category": "calculators",
+    "tags": [
+      "finance",
+      "retail",
+      "calculator"
+    ],
+    "seoTitle": "Калькулятор наценки онлайн: быстрый расчет",
+    "seoDescription": "Расчет торговой наценки по себестоимости и цене продажи.",
+    "keywords": [
+      "калькулятор наценки",
+      "расчет наценки",
+      "торговая наценка"
+    ],
+    "contentBlocks": [
+      {
+        "type": "fit",
+        "title": "Кому подойдет",
+        "items": [
+          "Предпринимателям и специалистам, которым нужен быстрый расчет: быстрая проверка цены перед публикацией товара.",
+          "Авторам нишевых сайтов, каталогов и микросервисов.",
+          "Пользователям, которым нужен понятный результат без сложной таблицы."
+        ]
+      },
+      {
+        "type": "usage",
+        "title": "Как использовать",
+        "items": [
+          "Введите исходные значения в поля калькулятора.",
+          "Проверьте результат и при необходимости сравните несколько сценариев.",
+          "Используйте расчет как ориентир, а не как юридическую, финансовую или медицинскую рекомендацию."
+        ]
+      },
+      {
+        "type": "solution",
+        "title": "Как решает задачу",
+        "items": [
+          "показывает, насколько цена продажи выше себестоимости",
+          "Снижает риск ошибки при первичной оценке.",
+          "Подводит к PDF-шаблону для сохранения и повторного использования расчета."
+        ]
+      }
+    ],
+    "monetization": {
+      "adSlot": true,
+      "affiliate": true,
+      "paidPdf": true,
+      "donation": true,
+      "telegramCta": true
+    },
+    "affiliateLinks": [
+      {
+        "label": "Шаблон расчета",
+        "url": "https://t.me/hubnovamedia",
+        "description": "Партнерский слот для сервиса, шаблона или консультации по теме: наценки."
+      }
+    ],
+    "pdfProduct": {
+      "title": "PDF-шаблон наценки",
+      "description": "Прайс-лист с наценкой, маржой и минимальной ценой продажи.",
+      "price": 5,
+      "currency": "USD",
+      "cta": "Скачать PDF-версию"
+    },
+    "faq": [
+      {
+        "question": "Можно ли считать результат точным расчетом?",
+        "answer": "Нет, это ориентировочный расчет для быстрой оценки. Для финальных решений проверьте исходные данные и условия вашей ситуации."
+      },
+      {
+        "question": "Можно ли использовать калькулятор для коммерческого предложения?",
+        "answer": "Да, результат удобно использовать как черновую оценку перед подготовкой счета, сметы или PDF-документа."
+      }
+    ],
+    "relatedItems": [
+      "margin-calculator",
+      "vat-calculator",
+      "calorie-calculator"
+    ],
+    "tool": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "cost",
+          "inputType": "number",
+          "label": "Себестоимость",
+          "min": 1,
+          "max": 100000000,
+          "defaultValue": 700
+        },
+        {
+          "name": "price",
+          "inputType": "number",
+          "label": "Цена продажи",
+          "min": 1,
+          "max": 100000000,
+          "defaultValue": 1200
+        }
+      ],
+      "formula": "((price - cost) / cost) * 100",
+      "resultText": "Наценка: {result}%.",
+      "resultFormat": "decimal"
+    },
+    "toolConfig": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "cost",
+          "inputType": "number",
+          "label": "Себестоимость",
+          "min": 1,
+          "max": 100000000,
+          "defaultValue": 700
+        },
+        {
+          "name": "price",
+          "inputType": "number",
+          "label": "Цена продажи",
+          "min": 1,
+          "max": 100000000,
+          "defaultValue": 1200
+        }
+      ],
+      "formula": "((price - cost) / cost) * 100",
+      "resultText": "Наценка: {result}%.",
+      "resultFormat": "decimal"
+    }
+  },
+  {
+    "slug": "payback-period-calculator",
+    "title": "Калькулятор окупаемости",
+    "description": "Расчет срока окупаемости вложений по инвестициям и ожидаемой ежемесячной прибыли.",
+    "projectType": "calculator",
+    "category": "calculators",
+    "tags": [
+      "finance",
+      "business",
+      "calculator"
+    ],
+    "seoTitle": "Калькулятор окупаемости онлайн: быстрый расчет",
+    "seoDescription": "Расчет срока окупаемости вложений по инвестициям и ожидаемой ежемесячной прибыли.",
+    "keywords": [
+      "калькулятор окупаемости",
+      "срок окупаемости",
+      "окупаемость бизнеса"
+    ],
+    "contentBlocks": [
+      {
+        "type": "fit",
+        "title": "Кому подойдет",
+        "items": [
+          "Предпринимателям и специалистам, которым нужен быстрый расчет: оценка запуска малого бизнеса или оборудования.",
+          "Авторам нишевых сайтов, каталогов и микросервисов.",
+          "Пользователям, которым нужен понятный результат без сложной таблицы."
+        ]
+      },
+      {
+        "type": "usage",
+        "title": "Как использовать",
+        "items": [
+          "Введите исходные значения в поля калькулятора.",
+          "Проверьте результат и при необходимости сравните несколько сценариев.",
+          "Используйте расчет как ориентир, а не как юридическую, финансовую или медицинскую рекомендацию."
+        ]
+      },
+      {
+        "type": "solution",
+        "title": "Как решает задачу",
+        "items": [
+          "показывает, через сколько месяцев проект вернет стартовые вложения",
+          "Снижает риск ошибки при первичной оценке.",
+          "Подводит к PDF-шаблону для сохранения и повторного использования расчета."
+        ]
+      }
+    ],
+    "monetization": {
+      "adSlot": true,
+      "affiliate": true,
+      "paidPdf": true,
+      "donation": true,
+      "telegramCta": true
+    },
+    "affiliateLinks": [
+      {
+        "label": "Шаблон расчета",
+        "url": "https://t.me/hubnovamedia",
+        "description": "Партнерский слот для сервиса, шаблона или консультации по теме: окупаемости."
+      }
+    ],
+    "pdfProduct": {
+      "title": "PDF-модель окупаемости",
+      "description": "Сценарии вложений, прибыли, срока окупаемости и запаса безопасности.",
+      "price": 5,
+      "currency": "USD",
+      "cta": "Скачать PDF-версию"
+    },
+    "faq": [
+      {
+        "question": "Можно ли считать результат точным расчетом?",
+        "answer": "Нет, это ориентировочный расчет для быстрой оценки. Для финальных решений проверьте исходные данные и условия вашей ситуации."
+      },
+      {
+        "question": "Можно ли использовать калькулятор для коммерческого предложения?",
+        "answer": "Да, результат удобно использовать как черновую оценку перед подготовкой счета, сметы или PDF-документа."
+      }
+    ],
+    "relatedItems": [
+      "small-business-profit-calculator",
+      "break-even-point-calculator",
+      "calorie-calculator"
+    ],
+    "tool": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "investment",
+          "inputType": "number",
+          "label": "Стартовые вложения",
+          "min": 1,
+          "max": 100000000,
+          "defaultValue": 350000
+        },
+        {
+          "name": "monthlyProfit",
+          "inputType": "number",
+          "label": "Прибыль в месяц",
+          "min": 1,
+          "max": 100000000,
+          "defaultValue": 55000
+        }
+      ],
+      "formula": "investment / monthlyProfit",
+      "resultText": "Окупаемость: {result} мес.",
+      "resultFormat": "decimal"
+    },
+    "toolConfig": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "investment",
+          "inputType": "number",
+          "label": "Стартовые вложения",
+          "min": 1,
+          "max": 100000000,
+          "defaultValue": 350000
+        },
+        {
+          "name": "monthlyProfit",
+          "inputType": "number",
+          "label": "Прибыль в месяц",
+          "min": 1,
+          "max": 100000000,
+          "defaultValue": 55000
+        }
+      ],
+      "formula": "investment / monthlyProfit",
+      "resultText": "Окупаемость: {result} мес.",
+      "resultFormat": "decimal"
+    }
+  },
+  {
+    "slug": "rent-cost-calculator",
+    "title": "Калькулятор аренды",
+    "description": "Расчет ежемесячной стоимости аренды по площади, ставке и дополнительным платежам.",
+    "projectType": "calculator",
+    "category": "calculators",
+    "tags": [
+      "real-estate",
+      "business",
+      "calculator"
+    ],
+    "seoTitle": "Калькулятор аренды онлайн: быстрый расчет",
+    "seoDescription": "Расчет ежемесячной стоимости аренды по площади, ставке и дополнительным платежам.",
+    "keywords": [
+      "калькулятор аренды",
+      "расчет аренды",
+      "аренда помещения"
+    ],
+    "contentBlocks": [
+      {
+        "type": "fit",
+        "title": "Кому подойдет",
+        "items": [
+          "Предпринимателям и специалистам, которым нужен быстрый расчет: сравнение помещений для точки продаж или офиса.",
+          "Авторам нишевых сайтов, каталогов и микросервисов.",
+          "Пользователям, которым нужен понятный результат без сложной таблицы."
+        ]
+      },
+      {
+        "type": "usage",
+        "title": "Как использовать",
+        "items": [
+          "Введите исходные значения в поля калькулятора.",
+          "Проверьте результат и при необходимости сравните несколько сценариев.",
+          "Используйте расчет как ориентир, а не как юридическую, финансовую или медицинскую рекомендацию."
+        ]
+      },
+      {
+        "type": "solution",
+        "title": "Как решает задачу",
+        "items": [
+          "показывает реальную нагрузку аренды на ежемесячный бюджет",
+          "Снижает риск ошибки при первичной оценке.",
+          "Подводит к PDF-шаблону для сохранения и повторного использования расчета."
+        ]
+      }
+    ],
+    "monetization": {
+      "adSlot": true,
+      "affiliate": true,
+      "paidPdf": true,
+      "donation": true,
+      "telegramCta": true
+    },
+    "affiliateLinks": [
+      {
+        "label": "Шаблон расчета",
+        "url": "https://t.me/hubnovamedia",
+        "description": "Партнерский слот для сервиса, шаблона или консультации по теме: аренды."
+      }
+    ],
+    "pdfProduct": {
+      "title": "PDF-чек-лист аренды",
+      "description": "Таблица сравнения помещений, ставок, коммунальных платежей и рисков.",
+      "price": 5,
+      "currency": "USD",
+      "cta": "Скачать PDF-версию"
+    },
+    "faq": [
+      {
+        "question": "Можно ли считать результат точным расчетом?",
+        "answer": "Нет, это ориентировочный расчет для быстрой оценки. Для финальных решений проверьте исходные данные и условия вашей ситуации."
+      },
+      {
+        "question": "Можно ли использовать калькулятор для коммерческого предложения?",
+        "answer": "Да, результат удобно использовать как черновую оценку перед подготовкой счета, сметы или PDF-документа."
+      }
+    ],
+    "relatedItems": [
+      "break-even-point-calculator",
+      "small-business-profit-calculator",
+      "payback-period-calculator"
+    ],
+    "tool": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "area",
+          "inputType": "number",
+          "label": "Площадь, м2",
+          "min": 1,
+          "max": 10000,
+          "defaultValue": 45
+        },
+        {
+          "name": "rentRate",
+          "inputType": "number",
+          "label": "Ставка за м2",
+          "min": 1,
+          "max": 100000,
+          "defaultValue": 1200
+        },
+        {
+          "name": "utilities",
+          "inputType": "number",
+          "label": "Коммунальные платежи",
+          "min": 0,
+          "max": 1000000,
+          "defaultValue": 15000
+        },
+        {
+          "name": "maintenance",
+          "inputType": "number",
+          "label": "Эксплуатационные расходы",
+          "min": 0,
+          "max": 1000000,
+          "defaultValue": 8000
+        }
+      ],
+      "formula": "area * rentRate + utilities + maintenance",
+      "resultText": "Ежемесячная аренда: {result} руб.",
+      "resultFormat": "money"
+    },
+    "toolConfig": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "area",
+          "inputType": "number",
+          "label": "Площадь, м2",
+          "min": 1,
+          "max": 10000,
+          "defaultValue": 45
+        },
+        {
+          "name": "rentRate",
+          "inputType": "number",
+          "label": "Ставка за м2",
+          "min": 1,
+          "max": 100000,
+          "defaultValue": 1200
+        },
+        {
+          "name": "utilities",
+          "inputType": "number",
+          "label": "Коммунальные платежи",
+          "min": 0,
+          "max": 1000000,
+          "defaultValue": 15000
+        },
+        {
+          "name": "maintenance",
+          "inputType": "number",
+          "label": "Эксплуатационные расходы",
+          "min": 0,
+          "max": 1000000,
+          "defaultValue": 8000
+        }
+      ],
+      "formula": "area * rentRate + utilities + maintenance",
+      "resultText": "Ежемесячная аренда: {result} руб.",
+      "resultFormat": "money"
+    }
+  },
+  {
+    "slug": "employee-salary-cost-calculator",
+    "title": "Калькулятор стоимости сотрудника",
+    "description": "Расчет полной месячной стоимости сотрудника с учетом зарплаты, взносов и бонусов.",
+    "projectType": "calculator",
+    "category": "calculators",
+    "tags": [
+      "hr",
+      "finance",
+      "calculator"
+    ],
+    "seoTitle": "Калькулятор стоимости сотрудника онлайн: быстрый расчет",
+    "seoDescription": "Расчет полной месячной стоимости сотрудника с учетом зарплаты, взносов и бонусов.",
+    "keywords": [
+      "калькулятор зарплаты сотрудника",
+      "стоимость сотрудника",
+      "фот расчет"
+    ],
+    "contentBlocks": [
+      {
+        "type": "fit",
+        "title": "Кому подойдет",
+        "items": [
+          "Предпринимателям и специалистам, которым нужен быстрый расчет: планирование найма в малом бизнесе.",
+          "Авторам нишевых сайтов, каталогов и микросервисов.",
+          "Пользователям, которым нужен понятный результат без сложной таблицы."
+        ]
+      },
+      {
+        "type": "usage",
+        "title": "Как использовать",
+        "items": [
+          "Введите исходные значения в поля калькулятора.",
+          "Проверьте результат и при необходимости сравните несколько сценариев.",
+          "Используйте расчет как ориентир, а не как юридическую, финансовую или медицинскую рекомендацию."
+        ]
+      },
+      {
+        "type": "solution",
+        "title": "Как решает задачу",
+        "items": [
+          "помогает оценить реальную нагрузку на фонд оплаты труда",
+          "Снижает риск ошибки при первичной оценке.",
+          "Подводит к PDF-шаблону для сохранения и повторного использования расчета."
+        ]
+      }
+    ],
+    "monetization": {
+      "adSlot": true,
+      "affiliate": true,
+      "paidPdf": true,
+      "donation": true,
+      "telegramCta": true
+    },
+    "affiliateLinks": [
+      {
+        "label": "Шаблон расчета",
+        "url": "https://t.me/hubnovamedia",
+        "description": "Партнерский слот для сервиса, шаблона или консультации по теме: стоимости сотрудника."
+      }
+    ],
+    "pdfProduct": {
+      "title": "PDF-модель найма",
+      "description": "Расчет зарплаты, налогов, бонусов и точки эффективности сотрудника.",
+      "price": 5,
+      "currency": "USD",
+      "cta": "Скачать PDF-версию"
+    },
+    "faq": [
+      {
+        "question": "Можно ли считать результат точным расчетом?",
+        "answer": "Нет, это ориентировочный расчет для быстрой оценки. Для финальных решений проверьте исходные данные и условия вашей ситуации."
+      },
+      {
+        "question": "Можно ли использовать калькулятор для коммерческого предложения?",
+        "answer": "Да, результат удобно использовать как черновую оценку перед подготовкой счета, сметы или PDF-документа."
+      }
+    ],
+    "relatedItems": [
+      "small-business-profit-calculator",
+      "break-even-point-calculator",
+      "calorie-calculator"
+    ],
+    "tool": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "salary",
+          "inputType": "number",
+          "label": "Оклад",
+          "min": 1,
+          "max": 10000000,
+          "defaultValue": 80000
+        },
+        {
+          "name": "contributionRate",
+          "inputType": "number",
+          "label": "Взносы и налоги, %",
+          "min": 0,
+          "max": 80,
+          "defaultValue": 30
+        },
+        {
+          "name": "benefits",
+          "inputType": "number",
+          "label": "Бонусы и компенсации",
+          "min": 0,
+          "max": 1000000,
+          "defaultValue": 10000
+        }
+      ],
+      "formula": "salary * (1 + contributionRate / 100) + benefits",
+      "resultText": "Полная стоимость сотрудника: {result} руб.",
+      "resultFormat": "money"
+    },
+    "toolConfig": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "salary",
+          "inputType": "number",
+          "label": "Оклад",
+          "min": 1,
+          "max": 10000000,
+          "defaultValue": 80000
+        },
+        {
+          "name": "contributionRate",
+          "inputType": "number",
+          "label": "Взносы и налоги, %",
+          "min": 0,
+          "max": 80,
+          "defaultValue": 30
+        },
+        {
+          "name": "benefits",
+          "inputType": "number",
+          "label": "Бонусы и компенсации",
+          "min": 0,
+          "max": 1000000,
+          "defaultValue": 10000
+        }
+      ],
+      "formula": "salary * (1 + contributionRate / 100) + benefits",
+      "resultText": "Полная стоимость сотрудника: {result} руб.",
+      "resultFormat": "money"
+    }
+  },
+  {
+    "slug": "break-even-point-calculator",
+    "title": "Калькулятор точки безубыточности",
+    "description": "Расчет количества продаж, нужного для покрытия постоянных и переменных расходов.",
+    "projectType": "calculator",
+    "category": "calculators",
+    "tags": [
+      "finance",
+      "business",
+      "calculator"
+    ],
+    "seoTitle": "Калькулятор точки безубыточности онлайн: быстрый расчет",
+    "seoDescription": "Расчет количества продаж, нужного для покрытия постоянных и переменных расходов.",
+    "keywords": [
+      "точка безубыточности",
+      "калькулятор безубыточности",
+      "break even"
+    ],
+    "contentBlocks": [
+      {
+        "type": "fit",
+        "title": "Кому подойдет",
+        "items": [
+          "Предпринимателям и специалистам, которым нужен быстрый расчет: проверка минимального объема продаж перед запуском.",
+          "Авторам нишевых сайтов, каталогов и микросервисов.",
+          "Пользователям, которым нужен понятный результат без сложной таблицы."
+        ]
+      },
+      {
+        "type": "usage",
+        "title": "Как использовать",
+        "items": [
+          "Введите исходные значения в поля калькулятора.",
+          "Проверьте результат и при необходимости сравните несколько сценариев.",
+          "Используйте расчет как ориентир, а не как юридическую, финансовую или медицинскую рекомендацию."
+        ]
+      },
+      {
+        "type": "solution",
+        "title": "Как решает задачу",
+        "items": [
+          "показывает, сколько единиц нужно продать, чтобы выйти в ноль",
+          "Снижает риск ошибки при первичной оценке.",
+          "Подводит к PDF-шаблону для сохранения и повторного использования расчета."
+        ]
+      }
+    ],
+    "monetization": {
+      "adSlot": true,
+      "affiliate": true,
+      "paidPdf": true,
+      "donation": true,
+      "telegramCta": true
+    },
+    "affiliateLinks": [
+      {
+        "label": "Шаблон расчета",
+        "url": "https://t.me/hubnovamedia",
+        "description": "Партнерский слот для сервиса, шаблона или консультации по теме: точки безубыточности."
+      }
+    ],
+    "pdfProduct": {
+      "title": "PDF-модель безубыточности",
+      "description": "Таблица цены, расходов, объема продаж и запаса прочности.",
+      "price": 5,
+      "currency": "USD",
+      "cta": "Скачать PDF-версию"
+    },
+    "faq": [
+      {
+        "question": "Можно ли считать результат точным расчетом?",
+        "answer": "Нет, это ориентировочный расчет для быстрой оценки. Для финальных решений проверьте исходные данные и условия вашей ситуации."
+      },
+      {
+        "question": "Можно ли использовать калькулятор для коммерческого предложения?",
+        "answer": "Да, результат удобно использовать как черновую оценку перед подготовкой счета, сметы или PDF-документа."
+      }
+    ],
+    "relatedItems": [
+      "small-business-profit-calculator",
+      "payback-period-calculator",
+      "rent-cost-calculator"
+    ],
+    "tool": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "fixedCosts",
+          "inputType": "number",
+          "label": "Постоянные расходы",
+          "min": 1,
+          "max": 100000000,
+          "defaultValue": 180000
+        },
+        {
+          "name": "price",
+          "inputType": "number",
+          "label": "Цена за единицу",
+          "min": 1,
+          "max": 10000000,
+          "defaultValue": 2500
+        },
+        {
+          "name": "variableCost",
+          "inputType": "number",
+          "label": "Переменные расходы на единицу",
+          "min": 0,
+          "max": 10000000,
+          "defaultValue": 900
+        }
+      ],
+      "formula": "fixedCosts / (price - variableCost)",
+      "resultText": "Точка безубыточности: {result} продаж.",
+      "resultFormat": "integer"
+    },
+    "toolConfig": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "fixedCosts",
+          "inputType": "number",
+          "label": "Постоянные расходы",
+          "min": 1,
+          "max": 100000000,
+          "defaultValue": 180000
+        },
+        {
+          "name": "price",
+          "inputType": "number",
+          "label": "Цена за единицу",
+          "min": 1,
+          "max": 10000000,
+          "defaultValue": 2500
+        },
+        {
+          "name": "variableCost",
+          "inputType": "number",
+          "label": "Переменные расходы на единицу",
+          "min": 0,
+          "max": 10000000,
+          "defaultValue": 900
+        }
+      ],
+      "formula": "fixedCosts / (price - variableCost)",
+      "resultText": "Точка безубыточности: {result} продаж.",
+      "resultFormat": "integer"
+    }
+  },
+  {
+    "slug": "fuel-consumption-calculator",
+    "title": "Калькулятор расхода топлива",
+    "description": "Расчет стоимости поездки по расстоянию, расходу топлива и цене за литр.",
+    "projectType": "calculator",
+    "category": "calculators",
+    "tags": [
+      "auto",
+      "delivery",
+      "calculator"
+    ],
+    "seoTitle": "Калькулятор расхода топлива онлайн: быстрый расчет",
+    "seoDescription": "Расчет стоимости поездки по расстоянию, расходу топлива и цене за литр.",
+    "keywords": [
+      "калькулятор расхода топлива",
+      "стоимость поездки",
+      "расход бензина"
+    ],
+    "contentBlocks": [
+      {
+        "type": "fit",
+        "title": "Кому подойдет",
+        "items": [
+          "Предпринимателям и специалистам, которым нужен быстрый расчет: оценка поездки, доставки или выезда к клиенту.",
+          "Авторам нишевых сайтов, каталогов и микросервисов.",
+          "Пользователям, которым нужен понятный результат без сложной таблицы."
+        ]
+      },
+      {
+        "type": "usage",
+        "title": "Как использовать",
+        "items": [
+          "Введите исходные значения в поля калькулятора.",
+          "Проверьте результат и при необходимости сравните несколько сценариев.",
+          "Используйте расчет как ориентир, а не как юридическую, финансовую или медицинскую рекомендацию."
+        ]
+      },
+      {
+        "type": "solution",
+        "title": "Как решает задачу",
+        "items": [
+          "показывает топливную часть себестоимости маршрута",
+          "Снижает риск ошибки при первичной оценке.",
+          "Подводит к PDF-шаблону для сохранения и повторного использования расчета."
+        ]
+      }
+    ],
+    "monetization": {
+      "adSlot": true,
+      "affiliate": true,
+      "paidPdf": true,
+      "donation": true,
+      "telegramCta": true
+    },
+    "affiliateLinks": [
+      {
+        "label": "Шаблон расчета",
+        "url": "https://t.me/hubnovamedia",
+        "description": "Партнерский слот для сервиса, шаблона или консультации по теме: расхода топлива."
+      }
+    ],
+    "pdfProduct": {
+      "title": "PDF-калькулятор маршрута",
+      "description": "Расчет топлива, пробега, доставки и маржинальности выезда.",
+      "price": 5,
+      "currency": "USD",
+      "cta": "Скачать PDF-версию"
+    },
+    "faq": [
+      {
+        "question": "Можно ли считать результат точным расчетом?",
+        "answer": "Нет, это ориентировочный расчет для быстрой оценки. Для финальных решений проверьте исходные данные и условия вашей ситуации."
+      },
+      {
+        "question": "Можно ли использовать калькулятор для коммерческого предложения?",
+        "answer": "Да, результат удобно использовать как черновую оценку перед подготовкой счета, сметы или PDF-документа."
+      }
+    ],
+    "relatedItems": [
+      "delivery-cost-calculator",
+      "small-business-profit-calculator",
+      "loan-payment-calculator"
+    ],
+    "tool": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "distance",
+          "inputType": "number",
+          "label": "Расстояние, км",
+          "min": 1,
+          "max": 100000,
+          "defaultValue": 120
+        },
+        {
+          "name": "consumption",
+          "inputType": "number",
+          "label": "Расход, л/100 км",
+          "min": 1,
+          "max": 50,
+          "defaultValue": 8.5
+        },
+        {
+          "name": "fuelPrice",
+          "inputType": "number",
+          "label": "Цена топлива за литр",
+          "min": 1,
+          "max": 1000,
+          "defaultValue": 65
+        }
+      ],
+      "formula": "distance * consumption / 100 * fuelPrice",
+      "resultText": "Стоимость топлива: {result} руб.",
+      "resultFormat": "money"
+    },
+    "toolConfig": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "distance",
+          "inputType": "number",
+          "label": "Расстояние, км",
+          "min": 1,
+          "max": 100000,
+          "defaultValue": 120
+        },
+        {
+          "name": "consumption",
+          "inputType": "number",
+          "label": "Расход, л/100 км",
+          "min": 1,
+          "max": 50,
+          "defaultValue": 8.5
+        },
+        {
+          "name": "fuelPrice",
+          "inputType": "number",
+          "label": "Цена топлива за литр",
+          "min": 1,
+          "max": 1000,
+          "defaultValue": 65
+        }
+      ],
+      "formula": "distance * consumption / 100 * fuelPrice",
+      "resultText": "Стоимость топлива: {result} руб.",
+      "resultFormat": "money"
+    }
+  },
+  {
+    "slug": "delivery-cost-calculator",
+    "title": "Калькулятор доставки",
+    "description": "Расчет стоимости доставки по базовой ставке, расстоянию и весу заказа.",
+    "projectType": "calculator",
+    "category": "calculators",
+    "tags": [
+      "delivery",
+      "commerce",
+      "calculator"
+    ],
+    "seoTitle": "Калькулятор доставки онлайн: быстрый расчет",
+    "seoDescription": "Расчет стоимости доставки по базовой ставке, расстоянию и весу заказа.",
+    "keywords": [
+      "калькулятор доставки",
+      "стоимость доставки",
+      "доставка расчет"
+    ],
+    "contentBlocks": [
+      {
+        "type": "fit",
+        "title": "Кому подойдет",
+        "items": [
+          "Предпринимателям и специалистам, которым нужен быстрый расчет: быстрая оценка доставки для интернет-магазина или локального сервиса.",
+          "Авторам нишевых сайтов, каталогов и микросервисов.",
+          "Пользователям, которым нужен понятный результат без сложной таблицы."
+        ]
+      },
+      {
+        "type": "usage",
+        "title": "Как использовать",
+        "items": [
+          "Введите исходные значения в поля калькулятора.",
+          "Проверьте результат и при необходимости сравните несколько сценариев.",
+          "Используйте расчет как ориентир, а не как юридическую, финансовую или медицинскую рекомендацию."
+        ]
+      },
+      {
+        "type": "solution",
+        "title": "Как решает задачу",
+        "items": [
+          "помогает заложить доставку в цену и не потерять маржу",
+          "Снижает риск ошибки при первичной оценке.",
+          "Подводит к PDF-шаблону для сохранения и повторного использования расчета."
+        ]
+      }
+    ],
+    "monetization": {
+      "adSlot": true,
+      "affiliate": true,
+      "paidPdf": true,
+      "donation": true,
+      "telegramCta": true
+    },
+    "affiliateLinks": [
+      {
+        "label": "Шаблон расчета",
+        "url": "https://t.me/hubnovamedia",
+        "description": "Партнерский слот для сервиса, шаблона или консультации по теме: доставки."
+      }
+    ],
+    "pdfProduct": {
+      "title": "PDF-тариф доставки",
+      "description": "Шаблон тарифа доставки с расстоянием, весом, зонами и маржой.",
+      "price": 5,
+      "currency": "USD",
+      "cta": "Скачать PDF-версию"
+    },
+    "faq": [
+      {
+        "question": "Можно ли считать результат точным расчетом?",
+        "answer": "Нет, это ориентировочный расчет для быстрой оценки. Для финальных решений проверьте исходные данные и условия вашей ситуации."
+      },
+      {
+        "question": "Можно ли использовать калькулятор для коммерческого предложения?",
+        "answer": "Да, результат удобно использовать как черновую оценку перед подготовкой счета, сметы или PDF-документа."
+      }
+    ],
+    "relatedItems": [
+      "fuel-consumption-calculator",
+      "margin-calculator",
+      "calorie-calculator"
+    ],
+    "tool": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "baseFee",
+          "inputType": "number",
+          "label": "Базовая ставка",
+          "min": 0,
+          "max": 100000,
+          "defaultValue": 300
+        },
+        {
+          "name": "distance",
+          "inputType": "number",
+          "label": "Расстояние, км",
+          "min": 0,
+          "max": 10000,
+          "defaultValue": 15
+        },
+        {
+          "name": "ratePerKm",
+          "inputType": "number",
+          "label": "Ставка за км",
+          "min": 0,
+          "max": 10000,
+          "defaultValue": 45
+        },
+        {
+          "name": "weight",
+          "inputType": "number",
+          "label": "Вес, кг",
+          "min": 0,
+          "max": 10000,
+          "defaultValue": 8
+        },
+        {
+          "name": "weightRate",
+          "inputType": "number",
+          "label": "Ставка за кг",
+          "min": 0,
+          "max": 10000,
+          "defaultValue": 20
+        }
+      ],
+      "formula": "baseFee + distance * ratePerKm + weight * weightRate",
+      "resultText": "Стоимость доставки: {result} руб.",
+      "resultFormat": "money"
+    },
+    "toolConfig": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "baseFee",
+          "inputType": "number",
+          "label": "Базовая ставка",
+          "min": 0,
+          "max": 100000,
+          "defaultValue": 300
+        },
+        {
+          "name": "distance",
+          "inputType": "number",
+          "label": "Расстояние, км",
+          "min": 0,
+          "max": 10000,
+          "defaultValue": 15
+        },
+        {
+          "name": "ratePerKm",
+          "inputType": "number",
+          "label": "Ставка за км",
+          "min": 0,
+          "max": 10000,
+          "defaultValue": 45
+        },
+        {
+          "name": "weight",
+          "inputType": "number",
+          "label": "Вес, кг",
+          "min": 0,
+          "max": 10000,
+          "defaultValue": 8
+        },
+        {
+          "name": "weightRate",
+          "inputType": "number",
+          "label": "Ставка за кг",
+          "min": 0,
+          "max": 10000,
+          "defaultValue": 20
+        }
+      ],
+      "formula": "baseFee + distance * ratePerKm + weight * weightRate",
+      "resultText": "Стоимость доставки: {result} руб.",
+      "resultFormat": "money"
+    }
+  },
+  {
+    "slug": "repair-budget-calculator",
+    "title": "Калькулятор ремонта",
+    "description": "Расчет бюджета ремонта по площади, ставке работ, материалам и резерву.",
+    "projectType": "calculator",
+    "category": "calculators",
+    "tags": [
+      "repair",
+      "construction",
+      "calculator"
+    ],
+    "seoTitle": "Калькулятор ремонта онлайн: быстрый расчет",
+    "seoDescription": "Расчет бюджета ремонта по площади, ставке работ, материалам и резерву.",
+    "keywords": [
+      "калькулятор ремонта",
+      "стоимость ремонта",
+      "смета ремонта"
+    ],
+    "contentBlocks": [
+      {
+        "type": "fit",
+        "title": "Кому подойдет",
+        "items": [
+          "Предпринимателям и специалистам, которым нужен быстрый расчет: предварительная оценка ремонта квартиры, офиса или торговой точки.",
+          "Авторам нишевых сайтов, каталогов и микросервисов.",
+          "Пользователям, которым нужен понятный результат без сложной таблицы."
+        ]
+      },
+      {
+        "type": "usage",
+        "title": "Как использовать",
+        "items": [
+          "Введите исходные значения в поля калькулятора.",
+          "Проверьте результат и при необходимости сравните несколько сценариев.",
+          "Используйте расчет как ориентир, а не как юридическую, финансовую или медицинскую рекомендацию."
+        ]
+      },
+      {
+        "type": "solution",
+        "title": "Как решает задачу",
+        "items": [
+          "показывает ориентир бюджета до общения с подрядчиком",
+          "Снижает риск ошибки при первичной оценке.",
+          "Подводит к PDF-шаблону для сохранения и повторного использования расчета."
+        ]
+      }
+    ],
+    "monetization": {
+      "adSlot": true,
+      "affiliate": true,
+      "paidPdf": true,
+      "donation": true,
+      "telegramCta": true
+    },
+    "affiliateLinks": [
+      {
+        "label": "Шаблон расчета",
+        "url": "https://t.me/hubnovamedia",
+        "description": "Партнерский слот для сервиса, шаблона или консультации по теме: ремонта."
+      }
+    ],
+    "pdfProduct": {
+      "title": "PDF-смета ремонта",
+      "description": "Шаблон сметы с работами, материалами, резервом и этапами оплаты.",
+      "price": 5,
+      "currency": "USD",
+      "cta": "Скачать PDF-версию"
+    },
+    "faq": [
+      {
+        "question": "Можно ли считать результат точным расчетом?",
+        "answer": "Нет, это ориентировочный расчет для быстрой оценки. Для финальных решений проверьте исходные данные и условия вашей ситуации."
+      },
+      {
+        "question": "Можно ли использовать калькулятор для коммерческого предложения?",
+        "answer": "Да, результат удобно использовать как черновую оценку перед подготовкой счета, сметы или PDF-документа."
+      }
+    ],
+    "relatedItems": [
+      "tile-calculator",
+      "wallpaper-calculator",
+      "roofing-calculator"
+    ],
+    "tool": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "area",
+          "inputType": "number",
+          "label": "Площадь, м2",
+          "min": 1,
+          "max": 10000,
+          "defaultValue": 55
+        },
+        {
+          "name": "workRate",
+          "inputType": "number",
+          "label": "Работы за м2",
+          "min": 0,
+          "max": 100000,
+          "defaultValue": 8500
+        },
+        {
+          "name": "materials",
+          "inputType": "number",
+          "label": "Материалы",
+          "min": 0,
+          "max": 100000000,
+          "defaultValue": 350000
+        },
+        {
+          "name": "contingency",
+          "inputType": "number",
+          "label": "Резерв",
+          "min": 0,
+          "max": 100000000,
+          "defaultValue": 80000
+        }
+      ],
+      "formula": "area * workRate + materials + contingency",
+      "resultText": "Ориентир бюджета ремонта: {result} руб.",
+      "resultFormat": "money"
+    },
+    "toolConfig": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "area",
+          "inputType": "number",
+          "label": "Площадь, м2",
+          "min": 1,
+          "max": 10000,
+          "defaultValue": 55
+        },
+        {
+          "name": "workRate",
+          "inputType": "number",
+          "label": "Работы за м2",
+          "min": 0,
+          "max": 100000,
+          "defaultValue": 8500
+        },
+        {
+          "name": "materials",
+          "inputType": "number",
+          "label": "Материалы",
+          "min": 0,
+          "max": 100000000,
+          "defaultValue": 350000
+        },
+        {
+          "name": "contingency",
+          "inputType": "number",
+          "label": "Резерв",
+          "min": 0,
+          "max": 100000000,
+          "defaultValue": 80000
+        }
+      ],
+      "formula": "area * workRate + materials + contingency",
+      "resultText": "Ориентир бюджета ремонта: {result} руб.",
+      "resultFormat": "money"
+    }
+  },
+  {
+    "slug": "concrete-volume-calculator",
+    "title": "Калькулятор бетона",
+    "description": "Расчет объема бетона по длине, ширине и высоте конструкции.",
+    "projectType": "calculator",
+    "category": "calculators",
+    "tags": [
+      "construction",
+      "materials",
+      "calculator"
+    ],
+    "seoTitle": "Калькулятор бетона онлайн: быстрый расчет",
+    "seoDescription": "Расчет объема бетона по длине, ширине и высоте конструкции.",
+    "keywords": [
+      "калькулятор бетона",
+      "объем бетона",
+      "бетон м3"
+    ],
+    "contentBlocks": [
+      {
+        "type": "fit",
+        "title": "Кому подойдет",
+        "items": [
+          "Предпринимателям и специалистам, которым нужен быстрый расчет: оценка фундамента, стяжки, дорожки или площадки.",
+          "Авторам нишевых сайтов, каталогов и микросервисов.",
+          "Пользователям, которым нужен понятный результат без сложной таблицы."
+        ]
+      },
+      {
+        "type": "usage",
+        "title": "Как использовать",
+        "items": [
+          "Введите исходные значения в поля калькулятора.",
+          "Проверьте результат и при необходимости сравните несколько сценариев.",
+          "Используйте расчет как ориентир, а не как юридическую, финансовую или медицинскую рекомендацию."
+        ]
+      },
+      {
+        "type": "solution",
+        "title": "Как решает задачу",
+        "items": [
+          "показывает примерный объем смеси в кубометрах",
+          "Снижает риск ошибки при первичной оценке.",
+          "Подводит к PDF-шаблону для сохранения и повторного использования расчета."
+        ]
+      }
+    ],
+    "monetization": {
+      "adSlot": true,
+      "affiliate": true,
+      "paidPdf": true,
+      "donation": true,
+      "telegramCta": true
+    },
+    "affiliateLinks": [
+      {
+        "label": "Шаблон расчета",
+        "url": "https://t.me/hubnovamedia",
+        "description": "Партнерский слот для сервиса, шаблона или консультации по теме: бетона."
+      }
+    ],
+    "pdfProduct": {
+      "title": "PDF-расчет бетона",
+      "description": "Таблица объема бетона, запаса, доставки и стоимости материалов.",
+      "price": 5,
+      "currency": "USD",
+      "cta": "Скачать PDF-версию"
+    },
+    "faq": [
+      {
+        "question": "Можно ли считать результат точным расчетом?",
+        "answer": "Нет, это ориентировочный расчет для быстрой оценки. Для финальных решений проверьте исходные данные и условия вашей ситуации."
+      },
+      {
+        "question": "Можно ли использовать калькулятор для коммерческого предложения?",
+        "answer": "Да, результат удобно использовать как черновую оценку перед подготовкой счета, сметы или PDF-документа."
+      }
+    ],
+    "relatedItems": [
+      "brick-calculator",
+      "block-masonry-calculator",
+      "repair-budget-calculator"
+    ],
+    "tool": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "length",
+          "inputType": "number",
+          "label": "Длина, м",
+          "min": 0.1,
+          "max": 1000,
+          "defaultValue": 6
+        },
+        {
+          "name": "width",
+          "inputType": "number",
+          "label": "Ширина, м",
+          "min": 0.1,
+          "max": 1000,
+          "defaultValue": 4
+        },
+        {
+          "name": "height",
+          "inputType": "number",
+          "label": "Высота, м",
+          "min": 0.01,
+          "max": 100,
+          "defaultValue": 0.2
+        }
+      ],
+      "formula": "length * width * height",
+      "resultText": "Объем бетона: {result} м3.",
+      "resultFormat": "decimal"
+    },
+    "toolConfig": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "length",
+          "inputType": "number",
+          "label": "Длина, м",
+          "min": 0.1,
+          "max": 1000,
+          "defaultValue": 6
+        },
+        {
+          "name": "width",
+          "inputType": "number",
+          "label": "Ширина, м",
+          "min": 0.1,
+          "max": 1000,
+          "defaultValue": 4
+        },
+        {
+          "name": "height",
+          "inputType": "number",
+          "label": "Высота, м",
+          "min": 0.01,
+          "max": 100,
+          "defaultValue": 0.2
+        }
+      ],
+      "formula": "length * width * height",
+      "resultText": "Объем бетона: {result} м3.",
+      "resultFormat": "decimal"
+    }
+  },
+  {
+    "slug": "brick-calculator",
+    "title": "Калькулятор кирпича",
+    "description": "Расчет количества кирпича по площади стены, норме на м2 и запасу.",
+    "projectType": "calculator",
+    "category": "calculators",
+    "tags": [
+      "construction",
+      "materials",
+      "calculator"
+    ],
+    "seoTitle": "Калькулятор кирпича онлайн: быстрый расчет",
+    "seoDescription": "Расчет количества кирпича по площади стены, норме на м2 и запасу.",
+    "keywords": [
+      "калькулятор кирпича",
+      "расчет кирпича",
+      "кирпич на м2"
+    ],
+    "contentBlocks": [
+      {
+        "type": "fit",
+        "title": "Кому подойдет",
+        "items": [
+          "Предпринимателям и специалистам, которым нужен быстрый расчет: предварительная закупка кирпича для кладки.",
+          "Авторам нишевых сайтов, каталогов и микросервисов.",
+          "Пользователям, которым нужен понятный результат без сложной таблицы."
+        ]
+      },
+      {
+        "type": "usage",
+        "title": "Как использовать",
+        "items": [
+          "Введите исходные значения в поля калькулятора.",
+          "Проверьте результат и при необходимости сравните несколько сценариев.",
+          "Используйте расчет как ориентир, а не как юридическую, финансовую или медицинскую рекомендацию."
+        ]
+      },
+      {
+        "type": "solution",
+        "title": "Как решает задачу",
+        "items": [
+          "помогает оценить объем материала с учетом запаса",
+          "Снижает риск ошибки при первичной оценке.",
+          "Подводит к PDF-шаблону для сохранения и повторного использования расчета."
+        ]
+      }
+    ],
+    "monetization": {
+      "adSlot": true,
+      "affiliate": true,
+      "paidPdf": true,
+      "donation": true,
+      "telegramCta": true
+    },
+    "affiliateLinks": [
+      {
+        "label": "Шаблон расчета",
+        "url": "https://t.me/hubnovamedia",
+        "description": "Партнерский слот для сервиса, шаблона или консультации по теме: кирпича."
+      }
+    ],
+    "pdfProduct": {
+      "title": "PDF-ведомость кирпича",
+      "description": "Расчет кирпича, запаса, доставки и ориентировочной стоимости.",
+      "price": 5,
+      "currency": "USD",
+      "cta": "Скачать PDF-версию"
+    },
+    "faq": [
+      {
+        "question": "Можно ли считать результат точным расчетом?",
+        "answer": "Нет, это ориентировочный расчет для быстрой оценки. Для финальных решений проверьте исходные данные и условия вашей ситуации."
+      },
+      {
+        "question": "Можно ли использовать калькулятор для коммерческого предложения?",
+        "answer": "Да, результат удобно использовать как черновую оценку перед подготовкой счета, сметы или PDF-документа."
+      }
+    ],
+    "relatedItems": [
+      "block-masonry-calculator",
+      "concrete-volume-calculator",
+      "repair-budget-calculator"
+    ],
+    "tool": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "wallArea",
+          "inputType": "number",
+          "label": "Площадь стен, м2",
+          "min": 1,
+          "max": 100000,
+          "defaultValue": 80
+        },
+        {
+          "name": "bricksPerSquareMeter",
+          "inputType": "number",
+          "label": "Кирпичей на м2",
+          "min": 1,
+          "max": 1000,
+          "defaultValue": 51
+        },
+        {
+          "name": "reservePercent",
+          "inputType": "number",
+          "label": "Запас, %",
+          "min": 0,
+          "max": 50,
+          "defaultValue": 8
+        }
+      ],
+      "formula": "wallArea * bricksPerSquareMeter * (1 + reservePercent / 100)",
+      "resultText": "Нужно кирпича: {result} шт.",
+      "resultFormat": "integer"
+    },
+    "toolConfig": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "wallArea",
+          "inputType": "number",
+          "label": "Площадь стен, м2",
+          "min": 1,
+          "max": 100000,
+          "defaultValue": 80
+        },
+        {
+          "name": "bricksPerSquareMeter",
+          "inputType": "number",
+          "label": "Кирпичей на м2",
+          "min": 1,
+          "max": 1000,
+          "defaultValue": 51
+        },
+        {
+          "name": "reservePercent",
+          "inputType": "number",
+          "label": "Запас, %",
+          "min": 0,
+          "max": 50,
+          "defaultValue": 8
+        }
+      ],
+      "formula": "wallArea * bricksPerSquareMeter * (1 + reservePercent / 100)",
+      "resultText": "Нужно кирпича: {result} шт.",
+      "resultFormat": "integer"
+    }
+  },
+  {
+    "slug": "block-masonry-calculator",
+    "title": "Калькулятор кладки блока",
+    "description": "Расчет количества строительных блоков по площади стены, размеру блока и запасу.",
+    "projectType": "calculator",
+    "category": "calculators",
+    "tags": [
+      "construction",
+      "materials",
+      "calculator"
+    ],
+    "seoTitle": "Калькулятор кладки блока онлайн: быстрый расчет",
+    "seoDescription": "Расчет количества строительных блоков по площади стены, размеру блока и запасу.",
+    "keywords": [
+      "калькулятор блока",
+      "кладка блока расчет",
+      "газоблок калькулятор"
+    ],
+    "contentBlocks": [
+      {
+        "type": "fit",
+        "title": "Кому подойдет",
+        "items": [
+          "Предпринимателям и специалистам, которым нужен быстрый расчет: оценка газоблока, пеноблока или керамоблока перед закупкой.",
+          "Авторам нишевых сайтов, каталогов и микросервисов.",
+          "Пользователям, которым нужен понятный результат без сложной таблицы."
+        ]
+      },
+      {
+        "type": "usage",
+        "title": "Как использовать",
+        "items": [
+          "Введите исходные значения в поля калькулятора.",
+          "Проверьте результат и при необходимости сравните несколько сценариев.",
+          "Используйте расчет как ориентир, а не как юридическую, финансовую или медицинскую рекомендацию."
+        ]
+      },
+      {
+        "type": "solution",
+        "title": "Как решает задачу",
+        "items": [
+          "показывает примерное количество блоков для стены",
+          "Снижает риск ошибки при первичной оценке.",
+          "Подводит к PDF-шаблону для сохранения и повторного использования расчета."
+        ]
+      }
+    ],
+    "monetization": {
+      "adSlot": true,
+      "affiliate": true,
+      "paidPdf": true,
+      "donation": true,
+      "telegramCta": true
+    },
+    "affiliateLinks": [
+      {
+        "label": "Шаблон расчета",
+        "url": "https://t.me/hubnovamedia",
+        "description": "Партнерский слот для сервиса, шаблона или консультации по теме: кладки блока."
+      }
+    ],
+    "pdfProduct": {
+      "title": "PDF-ведомость блоков",
+      "description": "Расчет блоков, запаса, доставки, клея и стоимости кладки.",
+      "price": 5,
+      "currency": "USD",
+      "cta": "Скачать PDF-версию"
+    },
+    "faq": [
+      {
+        "question": "Можно ли считать результат точным расчетом?",
+        "answer": "Нет, это ориентировочный расчет для быстрой оценки. Для финальных решений проверьте исходные данные и условия вашей ситуации."
+      },
+      {
+        "question": "Можно ли использовать калькулятор для коммерческого предложения?",
+        "answer": "Да, результат удобно использовать как черновую оценку перед подготовкой счета, сметы или PDF-документа."
+      }
+    ],
+    "relatedItems": [
+      "brick-calculator",
+      "concrete-volume-calculator",
+      "roofing-calculator"
+    ],
+    "tool": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "wallArea",
+          "inputType": "number",
+          "label": "Площадь стен, м2",
+          "min": 1,
+          "max": 100000,
+          "defaultValue": 90
+        },
+        {
+          "name": "blockLength",
+          "inputType": "number",
+          "label": "Длина блока, м",
+          "min": 0.1,
+          "max": 2,
+          "defaultValue": 0.6
+        },
+        {
+          "name": "blockHeight",
+          "inputType": "number",
+          "label": "Высота блока, м",
+          "min": 0.1,
+          "max": 2,
+          "defaultValue": 0.2
+        },
+        {
+          "name": "reservePercent",
+          "inputType": "number",
+          "label": "Запас, %",
+          "min": 0,
+          "max": 50,
+          "defaultValue": 7
+        }
+      ],
+      "formula": "wallArea / (blockLength * blockHeight) * (1 + reservePercent / 100)",
+      "resultText": "Нужно блоков: {result} шт.",
+      "resultFormat": "integer"
+    },
+    "toolConfig": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "wallArea",
+          "inputType": "number",
+          "label": "Площадь стен, м2",
+          "min": 1,
+          "max": 100000,
+          "defaultValue": 90
+        },
+        {
+          "name": "blockLength",
+          "inputType": "number",
+          "label": "Длина блока, м",
+          "min": 0.1,
+          "max": 2,
+          "defaultValue": 0.6
+        },
+        {
+          "name": "blockHeight",
+          "inputType": "number",
+          "label": "Высота блока, м",
+          "min": 0.1,
+          "max": 2,
+          "defaultValue": 0.2
+        },
+        {
+          "name": "reservePercent",
+          "inputType": "number",
+          "label": "Запас, %",
+          "min": 0,
+          "max": 50,
+          "defaultValue": 7
+        }
+      ],
+      "formula": "wallArea / (blockLength * blockHeight) * (1 + reservePercent / 100)",
+      "resultText": "Нужно блоков: {result} шт.",
+      "resultFormat": "integer"
+    }
+  },
+  {
+    "slug": "roofing-calculator",
+    "title": "Калькулятор кровли",
+    "description": "Расчет бюджета кровельного материала по площади, ставке за м2 и запасу.",
+    "projectType": "calculator",
+    "category": "calculators",
+    "tags": [
+      "construction",
+      "roofing",
+      "calculator"
+    ],
+    "seoTitle": "Калькулятор кровли онлайн: быстрый расчет",
+    "seoDescription": "Расчет бюджета кровельного материала по площади, ставке за м2 и запасу.",
+    "keywords": [
+      "калькулятор кровли",
+      "расчет крыши",
+      "стоимость кровли"
+    ],
+    "contentBlocks": [
+      {
+        "type": "fit",
+        "title": "Кому подойдет",
+        "items": [
+          "Предпринимателям и специалистам, которым нужен быстрый расчет: оценка кровли дома, навеса или хозяйственной постройки.",
+          "Авторам нишевых сайтов, каталогов и микросервисов.",
+          "Пользователям, которым нужен понятный результат без сложной таблицы."
+        ]
+      },
+      {
+        "type": "usage",
+        "title": "Как использовать",
+        "items": [
+          "Введите исходные значения в поля калькулятора.",
+          "Проверьте результат и при необходимости сравните несколько сценариев.",
+          "Используйте расчет как ориентир, а не как юридическую, финансовую или медицинскую рекомендацию."
+        ]
+      },
+      {
+        "type": "solution",
+        "title": "Как решает задачу",
+        "items": [
+          "показывает ориентир стоимости материала с запасом",
+          "Снижает риск ошибки при первичной оценке.",
+          "Подводит к PDF-шаблону для сохранения и повторного использования расчета."
+        ]
+      }
+    ],
+    "monetization": {
+      "adSlot": true,
+      "affiliate": true,
+      "paidPdf": true,
+      "donation": true,
+      "telegramCta": true
+    },
+    "affiliateLinks": [
+      {
+        "label": "Шаблон расчета",
+        "url": "https://t.me/hubnovamedia",
+        "description": "Партнерский слот для сервиса, шаблона или консультации по теме: кровли."
+      }
+    ],
+    "pdfProduct": {
+      "title": "PDF-расчет кровли",
+      "description": "Шаблон расчета площади, материала, запаса, крепежа и доставки.",
+      "price": 5,
+      "currency": "USD",
+      "cta": "Скачать PDF-версию"
+    },
+    "faq": [
+      {
+        "question": "Можно ли считать результат точным расчетом?",
+        "answer": "Нет, это ориентировочный расчет для быстрой оценки. Для финальных решений проверьте исходные данные и условия вашей ситуации."
+      },
+      {
+        "question": "Можно ли использовать калькулятор для коммерческого предложения?",
+        "answer": "Да, результат удобно использовать как черновую оценку перед подготовкой счета, сметы или PDF-документа."
+      }
+    ],
+    "relatedItems": [
+      "block-masonry-calculator",
+      "repair-budget-calculator",
+      "concrete-volume-calculator"
+    ],
+    "tool": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "roofArea",
+          "inputType": "number",
+          "label": "Площадь кровли, м2",
+          "min": 1,
+          "max": 100000,
+          "defaultValue": 120
+        },
+        {
+          "name": "materialRate",
+          "inputType": "number",
+          "label": "Материал за м2",
+          "min": 1,
+          "max": 100000,
+          "defaultValue": 1400
+        },
+        {
+          "name": "reservePercent",
+          "inputType": "number",
+          "label": "Запас, %",
+          "min": 0,
+          "max": 50,
+          "defaultValue": 10
+        }
+      ],
+      "formula": "roofArea * materialRate * (1 + reservePercent / 100)",
+      "resultText": "Стоимость кровельного материала: {result} руб.",
+      "resultFormat": "money"
+    },
+    "toolConfig": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "roofArea",
+          "inputType": "number",
+          "label": "Площадь кровли, м2",
+          "min": 1,
+          "max": 100000,
+          "defaultValue": 120
+        },
+        {
+          "name": "materialRate",
+          "inputType": "number",
+          "label": "Материал за м2",
+          "min": 1,
+          "max": 100000,
+          "defaultValue": 1400
+        },
+        {
+          "name": "reservePercent",
+          "inputType": "number",
+          "label": "Запас, %",
+          "min": 0,
+          "max": 50,
+          "defaultValue": 10
+        }
+      ],
+      "formula": "roofArea * materialRate * (1 + reservePercent / 100)",
+      "resultText": "Стоимость кровельного материала: {result} руб.",
+      "resultFormat": "money"
+    }
+  },
+  {
+    "slug": "tile-calculator",
+    "title": "Калькулятор плитки",
+    "description": "Расчет количества плитки по площади, размеру плитки и проценту запаса.",
+    "projectType": "calculator",
+    "category": "calculators",
+    "tags": [
+      "repair",
+      "materials",
+      "calculator"
+    ],
+    "seoTitle": "Калькулятор плитки онлайн: быстрый расчет",
+    "seoDescription": "Расчет количества плитки по площади, размеру плитки и проценту запаса.",
+    "keywords": [
+      "калькулятор плитки",
+      "расчет плитки",
+      "плитка на м2"
+    ],
+    "contentBlocks": [
+      {
+        "type": "fit",
+        "title": "Кому подойдет",
+        "items": [
+          "Предпринимателям и специалистам, которым нужен быстрый расчет: закупка плитки для пола, ванной, кухни или коммерческого помещения.",
+          "Авторам нишевых сайтов, каталогов и микросервисов.",
+          "Пользователям, которым нужен понятный результат без сложной таблицы."
+        ]
+      },
+      {
+        "type": "usage",
+        "title": "Как использовать",
+        "items": [
+          "Введите исходные значения в поля калькулятора.",
+          "Проверьте результат и при необходимости сравните несколько сценариев.",
+          "Используйте расчет как ориентир, а не как юридическую, финансовую или медицинскую рекомендацию."
+        ]
+      },
+      {
+        "type": "solution",
+        "title": "Как решает задачу",
+        "items": [
+          "помогает купить материал с запасом и без сильного перерасхода",
+          "Снижает риск ошибки при первичной оценке.",
+          "Подводит к PDF-шаблону для сохранения и повторного использования расчета."
+        ]
+      }
+    ],
+    "monetization": {
+      "adSlot": true,
+      "affiliate": true,
+      "paidPdf": true,
+      "donation": true,
+      "telegramCta": true
+    },
+    "affiliateLinks": [
+      {
+        "label": "Шаблон расчета",
+        "url": "https://t.me/hubnovamedia",
+        "description": "Партнерский слот для сервиса, шаблона или консультации по теме: плитки."
+      }
+    ],
+    "pdfProduct": {
+      "title": "PDF-расчет плитки",
+      "description": "Шаблон закупки плитки, клея, затирки, запаса и стоимости работ.",
+      "price": 5,
+      "currency": "USD",
+      "cta": "Скачать PDF-версию"
+    },
+    "faq": [
+      {
+        "question": "Можно ли считать результат точным расчетом?",
+        "answer": "Нет, это ориентировочный расчет для быстрой оценки. Для финальных решений проверьте исходные данные и условия вашей ситуации."
+      },
+      {
+        "question": "Можно ли использовать калькулятор для коммерческого предложения?",
+        "answer": "Да, результат удобно использовать как черновую оценку перед подготовкой счета, сметы или PDF-документа."
+      }
+    ],
+    "relatedItems": [
+      "repair-budget-calculator",
+      "wallpaper-calculator",
+      "concrete-volume-calculator"
+    ],
+    "tool": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "area",
+          "inputType": "number",
+          "label": "Площадь, м2",
+          "min": 1,
+          "max": 10000,
+          "defaultValue": 18
+        },
+        {
+          "name": "tileArea",
+          "inputType": "number",
+          "label": "Площадь одной плитки, м2",
+          "min": 0.01,
+          "max": 10,
+          "defaultValue": 0.18
+        },
+        {
+          "name": "reservePercent",
+          "inputType": "number",
+          "label": "Запас, %",
+          "min": 0,
+          "max": 50,
+          "defaultValue": 10
+        }
+      ],
+      "formula": "area / tileArea * (1 + reservePercent / 100)",
+      "resultText": "Нужно плитки: {result} шт.",
+      "resultFormat": "integer"
+    },
+    "toolConfig": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "area",
+          "inputType": "number",
+          "label": "Площадь, м2",
+          "min": 1,
+          "max": 10000,
+          "defaultValue": 18
+        },
+        {
+          "name": "tileArea",
+          "inputType": "number",
+          "label": "Площадь одной плитки, м2",
+          "min": 0.01,
+          "max": 10,
+          "defaultValue": 0.18
+        },
+        {
+          "name": "reservePercent",
+          "inputType": "number",
+          "label": "Запас, %",
+          "min": 0,
+          "max": 50,
+          "defaultValue": 10
+        }
+      ],
+      "formula": "area / tileArea * (1 + reservePercent / 100)",
+      "resultText": "Нужно плитки: {result} шт.",
+      "resultFormat": "integer"
+    }
+  },
+  {
+    "slug": "wallpaper-calculator",
+    "title": "Калькулятор обоев",
+    "description": "Расчет количества рулонов обоев по площади стен, покрытию рулона и запасу.",
+    "projectType": "calculator",
+    "category": "calculators",
+    "tags": [
+      "repair",
+      "materials",
+      "calculator"
+    ],
+    "seoTitle": "Калькулятор обоев онлайн: быстрый расчет",
+    "seoDescription": "Расчет количества рулонов обоев по площади стен, покрытию рулона и запасу.",
+    "keywords": [
+      "калькулятор обоев",
+      "расчет рулонов обоев",
+      "обои онлайн"
+    ],
+    "contentBlocks": [
+      {
+        "type": "fit",
+        "title": "Кому подойдет",
+        "items": [
+          "Предпринимателям и специалистам, которым нужен быстрый расчет: покупка обоев для комнаты, квартиры или офиса.",
+          "Авторам нишевых сайтов, каталогов и микросервисов.",
+          "Пользователям, которым нужен понятный результат без сложной таблицы."
+        ]
+      },
+      {
+        "type": "usage",
+        "title": "Как использовать",
+        "items": [
+          "Введите исходные значения в поля калькулятора.",
+          "Проверьте результат и при необходимости сравните несколько сценариев.",
+          "Используйте расчет как ориентир, а не как юридическую, финансовую или медицинскую рекомендацию."
+        ]
+      },
+      {
+        "type": "solution",
+        "title": "Как решает задачу",
+        "items": [
+          "показывает число рулонов с учетом разумного запаса",
+          "Снижает риск ошибки при первичной оценке.",
+          "Подводит к PDF-шаблону для сохранения и повторного использования расчета."
+        ]
+      }
+    ],
+    "monetization": {
+      "adSlot": true,
+      "affiliate": true,
+      "paidPdf": true,
+      "donation": true,
+      "telegramCta": true
+    },
+    "affiliateLinks": [
+      {
+        "label": "Шаблон расчета",
+        "url": "https://t.me/hubnovamedia",
+        "description": "Партнерский слот для сервиса, шаблона или консультации по теме: обоев."
+      }
+    ],
+    "pdfProduct": {
+      "title": "PDF-расчет обоев",
+      "description": "Таблица стен, рулонов, запаса, клея и стоимости отделки.",
+      "price": 5,
+      "currency": "USD",
+      "cta": "Скачать PDF-версию"
+    },
+    "faq": [
+      {
+        "question": "Можно ли считать результат точным расчетом?",
+        "answer": "Нет, это ориентировочный расчет для быстрой оценки. Для финальных решений проверьте исходные данные и условия вашей ситуации."
+      },
+      {
+        "question": "Можно ли использовать калькулятор для коммерческого предложения?",
+        "answer": "Да, результат удобно использовать как черновую оценку перед подготовкой счета, сметы или PDF-документа."
+      }
+    ],
+    "relatedItems": [
+      "repair-budget-calculator",
+      "tile-calculator",
+      "roofing-calculator"
+    ],
+    "tool": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "wallArea",
+          "inputType": "number",
+          "label": "Площадь стен, м2",
+          "min": 1,
+          "max": 10000,
+          "defaultValue": 42
+        },
+        {
+          "name": "rollCoverage",
+          "inputType": "number",
+          "label": "Покрытие рулона, м2",
+          "min": 1,
+          "max": 100,
+          "defaultValue": 5.3
+        },
+        {
+          "name": "reservePercent",
+          "inputType": "number",
+          "label": "Запас, %",
+          "min": 0,
+          "max": 50,
+          "defaultValue": 10
+        }
+      ],
+      "formula": "wallArea / rollCoverage * (1 + reservePercent / 100)",
+      "resultText": "Нужно рулонов: {result} шт.",
+      "resultFormat": "integer"
+    },
+    "toolConfig": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "wallArea",
+          "inputType": "number",
+          "label": "Площадь стен, м2",
+          "min": 1,
+          "max": 10000,
+          "defaultValue": 42
+        },
+        {
+          "name": "rollCoverage",
+          "inputType": "number",
+          "label": "Покрытие рулона, м2",
+          "min": 1,
+          "max": 100,
+          "defaultValue": 5.3
+        },
+        {
+          "name": "reservePercent",
+          "inputType": "number",
+          "label": "Запас, %",
+          "min": 0,
+          "max": 50,
+          "defaultValue": 10
+        }
+      ],
+      "formula": "wallArea / rollCoverage * (1 + reservePercent / 100)",
+      "resultText": "Нужно рулонов: {result} шт.",
+      "resultFormat": "integer"
+    }
+  },
+  {
+    "slug": "daily-water-calculator",
+    "title": "Калькулятор воды в день",
+    "description": "Расчет ориентировочной дневной нормы воды по весу и коэффициенту активности.",
+    "projectType": "calculator",
+    "category": "calculators",
+    "tags": [
+      "health",
+      "wellness",
+      "calculator"
+    ],
+    "seoTitle": "Калькулятор воды в день онлайн: быстрый расчет",
+    "seoDescription": "Расчет ориентировочной дневной нормы воды по весу и коэффициенту активности.",
+    "keywords": [
+      "калькулятор воды",
+      "норма воды в день",
+      "сколько пить воды"
+    ],
+    "contentBlocks": [
+      {
+        "type": "fit",
+        "title": "Кому подойдет",
+        "items": [
+          "Предпринимателям и специалистам, которым нужен быстрый расчет: быстрая оценка личной нормы воды для привычек и трекера.",
+          "Авторам нишевых сайтов, каталогов и микросервисов.",
+          "Пользователям, которым нужен понятный результат без сложной таблицы."
+        ]
+      },
+      {
+        "type": "usage",
+        "title": "Как использовать",
+        "items": [
+          "Введите исходные значения в поля калькулятора.",
+          "Проверьте результат и при необходимости сравните несколько сценариев.",
+          "Используйте расчет как ориентир, а не как юридическую, финансовую или медицинскую рекомендацию."
+        ]
+      },
+      {
+        "type": "solution",
+        "title": "Как решает задачу",
+        "items": [
+          "дает простой ориентир для ежедневного контроля",
+          "Снижает риск ошибки при первичной оценке.",
+          "Подводит к PDF-шаблону для сохранения и повторного использования расчета."
+        ]
+      }
+    ],
+    "monetization": {
+      "adSlot": true,
+      "affiliate": true,
+      "paidPdf": true,
+      "donation": true,
+      "telegramCta": true
+    },
+    "affiliateLinks": [
+      {
+        "label": "Шаблон расчета",
+        "url": "https://t.me/hubnovamedia",
+        "description": "Партнерский слот для сервиса, шаблона или консультации по теме: воды в день."
+      }
+    ],
+    "pdfProduct": {
+      "title": "PDF-трекер воды",
+      "description": "Дневной трекер воды, привычек и самочувствия.",
+      "price": 5,
+      "currency": "USD",
+      "cta": "Скачать PDF-версию"
+    },
+    "faq": [
+      {
+        "question": "Можно ли считать результат точным расчетом?",
+        "answer": "Нет, это ориентировочный расчет для быстрой оценки. Для финальных решений проверьте исходные данные и условия вашей ситуации."
+      },
+      {
+        "question": "Можно ли использовать калькулятор для коммерческого предложения?",
+        "answer": "Да, результат удобно использовать как черновую оценку перед подготовкой счета, сметы или PDF-документа."
+      }
+    ],
+    "relatedItems": [
+      "calorie-calculator",
+      "calorie-deficit-calculator",
+      "steps-calculator"
+    ],
+    "tool": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "weight",
+          "inputType": "number",
+          "label": "Вес, кг",
+          "min": 20,
+          "max": 300,
+          "defaultValue": 75
+        },
+        {
+          "name": "coefficient",
+          "inputType": "number",
+          "label": "Мл на 1 кг",
+          "min": 20,
+          "max": 50,
+          "defaultValue": 30
+        }
+      ],
+      "formula": "weight * coefficient",
+      "resultText": "Ориентир воды: {result} мл в день.",
+      "resultFormat": "integer"
+    },
+    "toolConfig": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "weight",
+          "inputType": "number",
+          "label": "Вес, кг",
+          "min": 20,
+          "max": 300,
+          "defaultValue": 75
+        },
+        {
+          "name": "coefficient",
+          "inputType": "number",
+          "label": "Мл на 1 кг",
+          "min": 20,
+          "max": 50,
+          "defaultValue": 30
+        }
+      ],
+      "formula": "weight * coefficient",
+      "resultText": "Ориентир воды: {result} мл в день.",
+      "resultFormat": "integer"
+    }
+  },
+  {
+    "slug": "calorie-deficit-calculator",
+    "title": "Калькулятор дефицита калорий",
+    "description": "Оценка возможного снижения веса по дневному дефициту калорий и сроку.",
+    "projectType": "calculator",
+    "category": "calculators",
+    "tags": [
+      "health",
+      "fitness",
+      "calculator"
+    ],
+    "seoTitle": "Калькулятор дефицита калорий онлайн: быстрый расчет",
+    "seoDescription": "Оценка возможного снижения веса по дневному дефициту калорий и сроку.",
+    "keywords": [
+      "калькулятор дефицита калорий",
+      "дефицит калорий",
+      "похудение расчет"
+    ],
+    "contentBlocks": [
+      {
+        "type": "fit",
+        "title": "Кому подойдет",
+        "items": [
+          "Предпринимателям и специалистам, которым нужен быстрый расчет: планирование питания и реалистичной цели на период.",
+          "Авторам нишевых сайтов, каталогов и микросервисов.",
+          "Пользователям, которым нужен понятный результат без сложной таблицы."
+        ]
+      },
+      {
+        "type": "usage",
+        "title": "Как использовать",
+        "items": [
+          "Введите исходные значения в поля калькулятора.",
+          "Проверьте результат и при необходимости сравните несколько сценариев.",
+          "Используйте расчет как ориентир, а не как юридическую, финансовую или медицинскую рекомендацию."
+        ]
+      },
+      {
+        "type": "solution",
+        "title": "Как решает задачу",
+        "items": [
+          "показывает приблизительный результат при стабильном дефиците",
+          "Снижает риск ошибки при первичной оценке.",
+          "Подводит к PDF-шаблону для сохранения и повторного использования расчета."
+        ]
+      }
+    ],
+    "monetization": {
+      "adSlot": true,
+      "affiliate": true,
+      "paidPdf": true,
+      "donation": true,
+      "telegramCta": true
+    },
+    "affiliateLinks": [
+      {
+        "label": "Шаблон расчета",
+        "url": "https://t.me/hubnovamedia",
+        "description": "Партнерский слот для сервиса, шаблона или консультации по теме: дефицита калорий."
+      }
+    ],
+    "pdfProduct": {
+      "title": "PDF-план дефицита калорий",
+      "description": "План питания, дефицита, веса и еженедельного контроля.",
+      "price": 5,
+      "currency": "USD",
+      "cta": "Скачать PDF-версию"
+    },
+    "faq": [
+      {
+        "question": "Можно ли считать результат точным расчетом?",
+        "answer": "Нет, это ориентировочный расчет для быстрой оценки. Для финальных решений проверьте исходные данные и условия вашей ситуации."
+      },
+      {
+        "question": "Можно ли использовать калькулятор для коммерческого предложения?",
+        "answer": "Да, результат удобно использовать как черновую оценку перед подготовкой счета, сметы или PDF-документа."
+      }
+    ],
+    "relatedItems": [
+      "calorie-calculator",
+      "daily-water-calculator",
+      "protein-calculator"
+    ],
+    "tool": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "dailyDeficit",
+          "inputType": "number",
+          "label": "Дефицит в день, ккал",
+          "min": 1,
+          "max": 3000,
+          "defaultValue": 500
+        },
+        {
+          "name": "days",
+          "inputType": "number",
+          "label": "Период, дней",
+          "min": 1,
+          "max": 3650,
+          "defaultValue": 30
+        }
+      ],
+      "formula": "dailyDeficit * days / 7700",
+      "resultText": "Ориентировочное снижение: {result} кг.",
+      "resultFormat": "decimal"
+    },
+    "toolConfig": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "dailyDeficit",
+          "inputType": "number",
+          "label": "Дефицит в день, ккал",
+          "min": 1,
+          "max": 3000,
+          "defaultValue": 500
+        },
+        {
+          "name": "days",
+          "inputType": "number",
+          "label": "Период, дней",
+          "min": 1,
+          "max": 3650,
+          "defaultValue": 30
+        }
+      ],
+      "formula": "dailyDeficit * days / 7700",
+      "resultText": "Ориентировочное снижение: {result} кг.",
+      "resultFormat": "decimal"
+    }
+  },
+  {
+    "slug": "steps-calculator",
+    "title": "Калькулятор шагов",
+    "description": "Расчет примерного количества шагов по дистанции и средней длине шага.",
+    "projectType": "calculator",
+    "category": "calculators",
+    "tags": [
+      "health",
+      "fitness",
+      "calculator"
+    ],
+    "seoTitle": "Калькулятор шагов онлайн: быстрый расчет",
+    "seoDescription": "Расчет примерного количества шагов по дистанции и средней длине шага.",
+    "keywords": [
+      "калькулятор шагов",
+      "шаги в километры",
+      "сколько шагов"
+    ],
+    "contentBlocks": [
+      {
+        "type": "fit",
+        "title": "Кому подойдет",
+        "items": [
+          "Предпринимателям и специалистам, которым нужен быстрый расчет: планирование прогулки, активности или челленджа.",
+          "Авторам нишевых сайтов, каталогов и микросервисов.",
+          "Пользователям, которым нужен понятный результат без сложной таблицы."
+        ]
+      },
+      {
+        "type": "usage",
+        "title": "Как использовать",
+        "items": [
+          "Введите исходные значения в поля калькулятора.",
+          "Проверьте результат и при необходимости сравните несколько сценариев.",
+          "Используйте расчет как ориентир, а не как юридическую, финансовую или медицинскую рекомендацию."
+        ]
+      },
+      {
+        "type": "solution",
+        "title": "Как решает задачу",
+        "items": [
+          "помогает перевести километры в понятную дневную цель",
+          "Снижает риск ошибки при первичной оценке.",
+          "Подводит к PDF-шаблону для сохранения и повторного использования расчета."
+        ]
+      }
+    ],
+    "monetization": {
+      "adSlot": true,
+      "affiliate": true,
+      "paidPdf": true,
+      "donation": true,
+      "telegramCta": true
+    },
+    "affiliateLinks": [
+      {
+        "label": "Шаблон расчета",
+        "url": "https://t.me/hubnovamedia",
+        "description": "Партнерский слот для сервиса, шаблона или консультации по теме: шагов."
+      }
+    ],
+    "pdfProduct": {
+      "title": "PDF-трекер шагов",
+      "description": "Таблица шагов, прогулок, активности и недельных целей.",
+      "price": 5,
+      "currency": "USD",
+      "cta": "Скачать PDF-версию"
+    },
+    "faq": [
+      {
+        "question": "Можно ли считать результат точным расчетом?",
+        "answer": "Нет, это ориентировочный расчет для быстрой оценки. Для финальных решений проверьте исходные данные и условия вашей ситуации."
+      },
+      {
+        "question": "Можно ли использовать калькулятор для коммерческого предложения?",
+        "answer": "Да, результат удобно использовать как черновую оценку перед подготовкой счета, сметы или PDF-документа."
+      }
+    ],
+    "relatedItems": [
+      "daily-water-calculator",
+      "calorie-deficit-calculator",
+      "calorie-calculator"
+    ],
+    "tool": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "distanceKm",
+          "inputType": "number",
+          "label": "Дистанция, км",
+          "min": 0.1,
+          "max": 10000,
+          "defaultValue": 5
+        },
+        {
+          "name": "stepLength",
+          "inputType": "number",
+          "label": "Длина шага, м",
+          "min": 0.2,
+          "max": 2,
+          "defaultValue": 0.75
+        }
+      ],
+      "formula": "distanceKm * 1000 / stepLength",
+      "resultText": "Примерное количество шагов: {result}.",
+      "resultFormat": "integer"
+    },
+    "toolConfig": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "distanceKm",
+          "inputType": "number",
+          "label": "Дистанция, км",
+          "min": 0.1,
+          "max": 10000,
+          "defaultValue": 5
+        },
+        {
+          "name": "stepLength",
+          "inputType": "number",
+          "label": "Длина шага, м",
+          "min": 0.2,
+          "max": 2,
+          "defaultValue": 0.75
+        }
+      ],
+      "formula": "distanceKm * 1000 / stepLength",
+      "resultText": "Примерное количество шагов: {result}.",
+      "resultFormat": "integer"
+    }
+  },
+  {
+    "slug": "goal-time-calculator",
+    "title": "Калькулятор времени до цели",
+    "description": "Расчет срока достижения цели по целевому объему и ежедневному прогрессу.",
+    "projectType": "calculator",
+    "category": "calculators",
+    "tags": [
+      "planning",
+      "productivity",
+      "calculator"
+    ],
+    "seoTitle": "Калькулятор времени до цели онлайн: быстрый расчет",
+    "seoDescription": "Расчет срока достижения цели по целевому объему и ежедневному прогрессу.",
+    "keywords": [
+      "калькулятор времени до цели",
+      "срок достижения цели",
+      "план цели"
+    ],
+    "contentBlocks": [
+      {
+        "type": "fit",
+        "title": "Кому подойдет",
+        "items": [
+          "Предпринимателям и специалистам, которым нужен быстрый расчет: планирование накоплений, тренировок, обучения или контент-плана.",
+          "Авторам нишевых сайтов, каталогов и микросервисов.",
+          "Пользователям, которым нужен понятный результат без сложной таблицы."
+        ]
+      },
+      {
+        "type": "usage",
+        "title": "Как использовать",
+        "items": [
+          "Введите исходные значения в поля калькулятора.",
+          "Проверьте результат и при необходимости сравните несколько сценариев.",
+          "Используйте расчет как ориентир, а не как юридическую, финансовую или медицинскую рекомендацию."
+        ]
+      },
+      {
+        "type": "solution",
+        "title": "Как решает задачу",
+        "items": [
+          "переводит большую цель в понятное количество дней",
+          "Снижает риск ошибки при первичной оценке.",
+          "Подводит к PDF-шаблону для сохранения и повторного использования расчета."
+        ]
+      }
+    ],
+    "monetization": {
+      "adSlot": true,
+      "affiliate": true,
+      "paidPdf": true,
+      "donation": true,
+      "telegramCta": true
+    },
+    "affiliateLinks": [
+      {
+        "label": "Шаблон расчета",
+        "url": "https://t.me/hubnovamedia",
+        "description": "Партнерский слот для сервиса, шаблона или консультации по теме: времени до цели."
+      }
+    ],
+    "pdfProduct": {
+      "title": "PDF-план достижения цели",
+      "description": "Шаблон цели, дневного прогресса, сроков и контрольных точек.",
+      "price": 5,
+      "currency": "USD",
+      "cta": "Скачать PDF-версию"
+    },
+    "faq": [
+      {
+        "question": "Можно ли считать результат точным расчетом?",
+        "answer": "Нет, это ориентировочный расчет для быстрой оценки. Для финальных решений проверьте исходные данные и условия вашей ситуации."
+      },
+      {
+        "question": "Можно ли использовать калькулятор для коммерческого предложения?",
+        "answer": "Да, результат удобно использовать как черновую оценку перед подготовкой счета, сметы или PDF-документа."
+      }
+    ],
+    "relatedItems": [
+      "steps-calculator",
+      "calorie-calculator",
+      "bmi-calculator"
+    ],
+    "tool": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "targetValue",
+          "inputType": "number",
+          "label": "Объем цели",
+          "min": 1,
+          "max": 100000000,
+          "defaultValue": 100
+        },
+        {
+          "name": "dailyProgress",
+          "inputType": "number",
+          "label": "Прогресс в день",
+          "min": 1,
+          "max": 100000000,
+          "defaultValue": 3
+        }
+      ],
+      "formula": "targetValue / dailyProgress",
+      "resultText": "До цели примерно: {result} дней.",
+      "resultFormat": "decimal"
+    },
+    "toolConfig": {
+      "type": "calculator",
+      "fields": [
+        {
+          "name": "targetValue",
+          "inputType": "number",
+          "label": "Объем цели",
+          "min": 1,
+          "max": 100000000,
+          "defaultValue": 100
+        },
+        {
+          "name": "dailyProgress",
+          "inputType": "number",
+          "label": "Прогресс в день",
+          "min": 1,
+          "max": 100000000,
+          "defaultValue": 3
+        }
+      ],
+      "formula": "targetValue / dailyProgress",
+      "resultText": "До цели примерно: {result} дней.",
+      "resultFormat": "decimal"
+    }
+  }
+]

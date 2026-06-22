@@ -1,0 +1,12 @@
+{
+  "profile": "calculators",
+  "siteName": "calculator-factory-1806",
+  "title": "Calculator Factory",
+  "description": "A focused microsite for niche calculators, estimates and practical business tools.",
+  "primaryRoutes": [
+    "/",
+    "/tools",
+    "/category/calculators"
+  ],
+  "generatedFrom": "MicroProject Factory"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "calculator-factory-1806",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "prisma generate && next build",
+    "start": "next start",
+    "lint": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "db:generate": "prisma generate",
+    "db:push": "prisma db push",
+    "db:seed": "tsx prisma/seed.ts",
+    "agent:validate": "tsx agent/scripts/validate-task.ts agent/tasks/example-task.json",
+    "agent:task": "tsx agent/scripts/generate-task.ts",
+    "agent:dry-run": "tsx agent/scripts/agent-dry-run.ts",
+    "agent:checks": "tsx agent/scripts/run-checks.ts",
+    "agent:run": "tsx agent/scripts/agent-run.ts",
+    "agent:run:calculators": "tsx agent/scripts/agent-run.ts agent/tasks/generate-20-calculators.json",
+    "agent:run:calculators:commit": "tsx agent/scripts/agent-run.ts agent/tasks/generate-20-calculators.json --mode=commit",
+    "agent:telegram": "tsx agent/scripts/telegram-agent-entry.ts",
+    "agent:telegram:test": "tsx agent/scripts/telegram-agent-entry.ts \"/agent status\"",
+    "agent:telegram:status": "tsx agent/scripts/telegram-agent-entry.ts \"/agent status\"",
+    "agent:full:test": "tsx agent/scripts/telegram-agent-entry.ts \"/agent preview documents 5\"",
+    "agent:clone:preview": "tsx agent/scripts/telegram-agent-entry.ts \"/agent clone-site calculators --name calculator-factory\"",
+    "agent:clone:calculators": "tsx agent/scripts/telegram-agent-entry.ts \"/agent clone-site calculators --name calculator-factory --confirm\"",
+    "generate:ideas": "node scripts/generate-business-ideas.mjs"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.0.0",
+    "clsx": "^2.1.1",
+    "dotenv": "^16.6.1",
+    "lucide-react": "^0.468.0",
+    "next": "^15.0.0",
+    "pdfkit": "^0.19.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@netlify/plugin-nextjs": "^5.15.11",
+    "@types/node": "^22.10.2",
+    "@types/pdfkit": "^0.17.6",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "prisma": "^6.0.0",
+    "tailwindcss": "^3.4.17",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "prisma": {
+    "seed": "tsx prisma/seed.ts"
+  }
+}

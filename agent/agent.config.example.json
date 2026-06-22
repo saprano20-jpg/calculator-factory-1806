@@ -1,0 +1,15 @@
+{
+  "githubOwner": "your-github-owner",
+  "githubRepo": "your-github-repo",
+  "githubBranch": "main",
+  "netlifyBuildHookUrl": "https://api.netlify.com/build_hooks/your-hook-id",
+  "telegramChatId": "123456789",
+  "allowedPaths": [
+    "src/data/microprojects"
+  ],
+  "maxFilesPerRun": 20,
+  "mode": "draft",
+  "allowCommit": false,
+  "allowDeploy": false,
+  "allowTelegramDelivery": false
+}

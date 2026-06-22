@@ -1,0 +1,36 @@
+{
+  "id": "construction",
+  "label": "Construction Tools Factory",
+  "packageName": "construction-tools-factory",
+  "siteTitle": "Construction Tools Factory",
+  "siteDescription": "A focused microsite for construction calculators, checklists and document generators.",
+  "fallbackSiteUrl": "https://construction-tools-factory.netlify.app",
+  "keepDataFiles": [
+    "calculators.json",
+    "checklists.json",
+    "document-generators.json"
+  ],
+  "filterKeywords": [
+    "construction",
+    "repair",
+    "concrete",
+    "brick",
+    "block",
+    "roof",
+    "roofing",
+    "tile",
+    "wallpaper",
+    "materials",
+    "premises",
+    "rental-space"
+  ],
+  "primaryRoutes": [
+    "/",
+    "/tools",
+    "/projects"
+  ],
+  "notes": [
+    "Keeps only construction-related calculators, checklists and document generators.",
+    "Related items are repaired to point only to kept slugs."
+  ]
+}

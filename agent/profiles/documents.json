@@ -1,0 +1,22 @@
+{
+  "id": "documents",
+  "label": "Document Factory",
+  "packageName": "document-factory",
+  "siteTitle": "Document Factory",
+  "siteDescription": "A focused microsite for document generators, drafts, templates and paid PDF products.",
+  "fallbackSiteUrl": "https://document-factory.netlify.app",
+  "keepDataFiles": [
+    "document-generators.json"
+  ],
+  "filterKeywords": [],
+  "primaryRoutes": [
+    "/",
+    "/tools",
+    "/product",
+    "/category/documents"
+  ],
+  "notes": [
+    "Keeps document generator data, product pages and generator components.",
+    "Other microproject data files are replaced with empty arrays in the clone."
+  ]
+}

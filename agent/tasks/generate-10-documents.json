@@ -1,0 +1,18 @@
+{
+  "id": "task-generate-10-documents",
+  "title": "Generate 10 document generator microprojects",
+  "type": "generate_microprojects",
+  "priority": "medium",
+  "instructions": "Создать 10 генераторов документов для MicroProject Factory: договор аренды помещения, договор оказания услуг, договор займа, акт сверки, заявление, жалоба, объяснительная, гарантийное письмо, уведомление, счет на оплату. Не менять архитектуру приложения, компоненты, маршруты, package-lock, секреты или файлы вне allowedPaths.",
+  "targetFiles": [
+    "src/data/microprojects/document-generators.json"
+  ],
+  "acceptanceCriteria": [
+    "Создано 10 новых microproject JSON-объектов категории documents.",
+    "Каждый объект имеет уникальный slug и поле tool.type=document-generator.",
+    "Изменения ограничены src/data/microprojects/document-generators.json и отчетом в agent/reports.",
+    "relatedItems каждого нового объекта ссылаются только на существующие slug.",
+    "Проект проходит npm.cmd run lint и npm.cmd run build перед commit-режимом."
+  ],
+  "createdAt": "2026-06-22T00:00:00.000Z"
+}

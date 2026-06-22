@@ -1,0 +1,21 @@
+{
+  "id": "calculators",
+  "label": "Calculator Factory",
+  "packageName": "calculator-factory",
+  "siteTitle": "Calculator Factory",
+  "siteDescription": "A focused microsite for niche calculators, estimates and practical business tools.",
+  "fallbackSiteUrl": "https://calculator-factory.netlify.app",
+  "keepDataFiles": [
+    "calculators.json"
+  ],
+  "filterKeywords": [],
+  "primaryRoutes": [
+    "/",
+    "/tools",
+    "/category/calculators"
+  ],
+  "notes": [
+    "Keeps calculator data and shared tool pages.",
+    "Non-calculator microproject data files are replaced with empty arrays in the clone."
+  ]
+}

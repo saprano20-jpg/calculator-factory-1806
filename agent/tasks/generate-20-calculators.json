@@ -1,0 +1,19 @@
+{
+  "id": "task-generate-20-calculators",
+  "title": "Generate 20 niche calculator microprojects",
+  "type": "generate_microprojects",
+  "priority": "high",
+  "instructions": "Создать 20 новых нишевых калькуляторов для MicroProject Factory: НДС, маржа, наценка, окупаемость, аренда, зарплата сотрудника, точка безубыточности, расход топлива, доставка, ремонт, бетон, кирпич, кладка блока, кровля, плитка, обои, вода в день, дефицит калорий, шаги, время до цели. Не менять архитектуру приложения, компоненты, маршруты, package-lock, секреты или файлы вне allowedPaths.",
+  "targetFiles": [
+    "src/data/microprojects/calculators.json"
+  ],
+  "acceptanceCriteria": [
+    "Создано 20 новых microproject JSON-объектов категории calculators.",
+    "Каждый объект имеет уникальный slug и поле tool для страницы калькулятора.",
+    "Изменения ограничены src/data/microprojects/calculators.json и отчетом в agent/reports.",
+    "relatedItems каждого нового объекта ссылаются только на существующие slug.",
+    "Проект проходит npm.cmd run lint и npm.cmd run build."
+  ],
+  "createdAt": "2026-06-22T00:00:00.000Z"
+}
+

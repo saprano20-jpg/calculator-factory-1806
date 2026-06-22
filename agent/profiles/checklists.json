@@ -1,0 +1,21 @@
+{
+  "id": "checklists",
+  "label": "Checklist Factory",
+  "packageName": "checklist-factory",
+  "siteTitle": "Checklist Factory",
+  "siteDescription": "A focused microsite for practical checklists and reusable operating workflows.",
+  "fallbackSiteUrl": "https://checklist-factory.netlify.app",
+  "keepDataFiles": [
+    "checklists.json"
+  ],
+  "filterKeywords": [],
+  "primaryRoutes": [
+    "/",
+    "/projects",
+    "/category/checklists"
+  ],
+  "notes": [
+    "Keeps checklist data and shared project pages.",
+    "Other microproject data files are replaced with empty arrays in the clone."
+  ]
+}
