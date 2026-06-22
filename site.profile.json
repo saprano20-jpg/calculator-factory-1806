@@ -2,11 +2,17 @@
   "profile": "calculators",
   "siteName": "calculator-factory-1806",
   "title": "Calculator Factory",
-  "description": "A focused microsite for niche calculators, estimates and practical business tools.",
+  "description": "A focused SEO microsite for free online calculators across business, finance, construction, health, home and auto.",
   "primaryRoutes": [
     "/",
     "/tools",
-    "/category/calculators"
+    "/category/business",
+    "/category/finance",
+    "/category/construction",
+    "/category/health",
+    "/category/home",
+    "/category/auto"
   ],
-  "generatedFrom": "MicroProject Factory"
+  "brand": "Calculator Factory",
+  "standalone": true
 }

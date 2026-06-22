@@ -20,14 +20,14 @@ const netlifySubscribeEndpoint = "/netlify-forms.html";
 const netlifySubscribeFunctionEndpoint = "/.netlify/functions/form-submission";
 
 export function SubscribeForm({
-  source = "site",
+  source = "calculator-factory",
   compact = false,
-  title = "Получать новые идеи",
-  description = "Раз в неделю: свежие ниши, цифры по запуску и короткие проверки спроса.",
+  title = "Получать новые калькуляторы",
+  description = "Новые формулы, PDF-таблицы и подборки калькуляторов для бизнеса, финансов, ремонта, дома, авто и здоровья.",
   buttonLabel = "Подписаться",
   loadingLabel = "Сохраняем...",
   placeholder = "you@example.com",
-  successMessage = "Готово. Отправим лучшие идеи и расчеты окупаемости."
+  successMessage = "Готово. Отправим новые калькуляторы и PDF-таблицы формул."
 }: SubscribeFormProps) {
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
@@ -69,10 +69,10 @@ export function SubscribeForm({
 
         if (!telegramResponse.ok) {
           const details = await telegramResponse.text();
-          console.error("Telegram subscription notification failed:", telegramResponse.status, details);
+          console.error("Subscription notification failed:", telegramResponse.status, details);
         }
       } catch (error) {
-        console.error("Telegram subscription notification failed:", error);
+        console.error("Subscription notification failed:", error);
       }
 
       setStatus("success");
@@ -98,9 +98,7 @@ export function SubscribeForm({
       {!compact ? (
         <div>
           <p className="font-display text-xl font-black">{title}</p>
-          <p className="mt-1 text-sm leading-6 text-[#526266]">
-            {description}
-          </p>
+          <p className="mt-1 text-sm leading-6 text-[#526266]">{description}</p>
         </div>
       ) : null}
       <div className="flex flex-col gap-3 sm:flex-row">

@@ -17,7 +17,7 @@ export function buildMicroProjectMetadata(project: MicroProject, path: string): 
       description: project.seoDescription,
       type: "article",
       url: canonical,
-      siteName: "MicroProject Factory"
+      siteName: "Calculator Factory"
     },
     twitter: {
       card: "summary",
@@ -41,7 +41,7 @@ export function buildCollectionMetadata(title: string, description: string, path
       description,
       type: "website",
       url: canonical,
-      siteName: "MicroProject Factory"
+      siteName: "Calculator Factory"
     }
   };
 }

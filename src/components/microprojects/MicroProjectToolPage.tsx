@@ -21,10 +21,6 @@ type MicroProjectToolPageProps = {
 };
 
 export function MicroProjectToolPage({ project, path }: MicroProjectToolPageProps) {
-  if (!project.tool) {
-    return null;
-  }
-
   const baseUrl = getSiteUrl();
   const relatedProjects = getRelatedProjects(project);
   const breadcrumbs = getMicroProjectBreadcrumbs(project, path);
@@ -44,13 +40,13 @@ export function MicroProjectToolPage({ project, path }: MicroProjectToolPageProp
             <p className="mt-5 max-w-3xl text-lg leading-8 text-[#526266]">{project.description}</p>
           </div>
           <div className="flex flex-col gap-3 sm:flex-row">
-            <Link className="secondary-button" href={`/projects/${project.slug}`}>
-              SEO-страница
-              <ArrowRight size={16} aria-hidden />
-            </Link>
-            <Link className="secondary-button" href={`/projects/${project.slug}/pdf`}>
+            <Link className="secondary-button" href={`/tools/${project.slug}/pdf`}>
               <FileDown size={16} aria-hidden />
-              Скачать PDF-версию
+              Скачать PDF-таблицу формул
+            </Link>
+            <Link className="secondary-button" href="/tools">
+              Все калькуляторы
+              <ArrowRight size={16} aria-hidden />
             </Link>
           </div>
           <div className="flex flex-wrap gap-2">
@@ -99,10 +95,10 @@ export function MicroProjectToolPage({ project, path }: MicroProjectToolPageProp
 
       {relatedProjects.length > 0 ? (
         <section className="grid gap-4">
-          <h2 className="font-display text-3xl font-black">Похожие страницы</h2>
+          <h2 className="font-display text-3xl font-black">Похожие калькуляторы</h2>
           <div className="grid gap-4 md:grid-cols-3">
             {relatedProjects.map((relatedProject) => (
-              <MicroProjectCard key={relatedProject.slug} project={relatedProject} />
+              <MicroProjectCard href={`/tools/${relatedProject.slug}`} key={relatedProject.slug} project={relatedProject} />
             ))}
           </div>
         </section>

@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { ArrowRight, BadgeDollarSign, FileText, HeartHandshake, Send } from "lucide-react";
+import { ArrowRight, BadgeDollarSign, FileText } from "lucide-react";
 import { AdSlot } from "@/components/AdSlot";
+import { SubscribeForm } from "@/components/SubscribeForm";
 import type { MicroProject } from "@/lib/microprojects";
 
 type MonetizationSlotsProps = {
@@ -10,7 +11,7 @@ type MonetizationSlotsProps = {
 export function MonetizationSlots({ project }: MonetizationSlotsProps) {
   return (
     <aside className="grid gap-4">
-      {project.monetization.adSlot ? <AdSlot label="Рекламный слот микропроекта" /> : null}
+      {project.monetization.adSlot ? <AdSlot label="Рекламный блок калькулятора" /> : null}
 
       {project.monetization.paidPdf ? (
         <section className="soft-panel rounded-md p-5">
@@ -19,20 +20,14 @@ export function MonetizationSlots({ project }: MonetizationSlotsProps) {
               <FileText size={20} aria-hidden />
             </span>
             <div>
-              <p className="font-display text-xl font-black">{project.pdfProduct.title}</p>
+              <p className="font-display text-xl font-black">PDF-таблица формул</p>
               <p className="mt-2 text-sm leading-6 text-[#526266]">{project.pdfProduct.description}</p>
             </div>
           </div>
-          <div className="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-1">
-            <Link className="primary-button" href={`/projects/${project.slug}/pdf`}>
-              {project.pdfProduct.cta}
-              <ArrowRight size={16} aria-hidden />
-            </Link>
-            <Link className="secondary-button" href={`/product/${project.slug}`}>
-              Страница продукта
-              <ArrowRight size={16} aria-hidden />
-            </Link>
-          </div>
+          <Link className="primary-button mt-4" href={`/tools/${project.slug}/pdf`}>
+            Скачать PDF-таблицу формул
+            <ArrowRight size={16} aria-hidden />
+          </Link>
         </section>
       ) : null}
 
@@ -40,7 +35,7 @@ export function MonetizationSlots({ project }: MonetizationSlotsProps) {
         <section className="surface-card p-5">
           <div className="flex items-center gap-3">
             <BadgeDollarSign className="text-[#0f6b47]" size={22} aria-hidden />
-            <h2 className="font-display text-xl font-black">Партнерские ссылки</h2>
+            <h2 className="font-display text-xl font-black">Affiliate slot</h2>
           </div>
           <div className="mt-4 grid gap-3">
             {project.affiliateLinks.map((link) => (
@@ -56,26 +51,13 @@ export function MonetizationSlots({ project }: MonetizationSlotsProps) {
         </section>
       ) : null}
 
-      <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
-        {project.monetization.telegramCta ? (
-          <a className="secondary-button justify-between" href="https://t.me/hubnovamedia" rel="noopener noreferrer" target="_blank">
-            <span className="inline-flex items-center gap-2">
-              <Send size={17} aria-hidden />
-              Telegram CTA
-            </span>
-            <ArrowRight size={15} aria-hidden />
-          </a>
-        ) : null}
-        {project.monetization.donation ? (
-          <a className="secondary-button justify-between" href="https://boosty.to/hubnovamedia" rel="noopener noreferrer" target="_blank">
-            <span className="inline-flex items-center gap-2">
-              <HeartHandshake size={17} aria-hidden />
-              Донат / Boosty
-            </span>
-            <ArrowRight size={15} aria-hidden />
-          </a>
-        ) : null}
-      </section>
+      <SubscribeForm
+        source={`calculator-${project.slug}`}
+        title="Получать новые формулы"
+        description="Новые калькуляторы, PDF-таблицы и практические подборки для быстрых расчетов."
+        buttonLabel="Подписаться"
+        successMessage="Готово. Пришлем новые формулы и калькуляторы."
+      />
     </aside>
   );
 }

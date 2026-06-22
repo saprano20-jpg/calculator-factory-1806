@@ -16,7 +16,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: TagPageProps) {
   const { slug } = await params;
 
-  return buildCollectionMetadata(`Тег ${slug}: микропроекты`, `Все SEO-страницы и инструменты с тегом ${slug}.`, `/tag/${slug}`);
+  return buildCollectionMetadata(`Калькуляторы по тегу ${slug}`, `Все онлайн-калькуляторы Calculator Factory с тегом ${slug}.`, `/tag/${slug}`);
 }
 
 export default async function TagPage({ params }: TagPageProps) {
@@ -35,9 +35,9 @@ export default async function TagPage({ params }: TagPageProps) {
           <h1 className="mt-3 font-display text-4xl font-black leading-tight sm:text-6xl">{slug}</h1>
         </div>
         <div className="grid gap-3">
-          <p className="text-lg leading-8 text-[#526266]">Теговые страницы создаются из JSON и дают дополнительную перелинковку между нишами.</p>
-          <Link className="secondary-button w-fit" href="/projects">
-            Все проекты
+          <p className="text-lg leading-8 text-[#526266]">Подборка интерактивных калькуляторов, связанных одной темой или задачей.</p>
+          <Link className="secondary-button w-fit" href="/tools">
+            Все калькуляторы
             <ArrowRight size={16} aria-hidden />
           </Link>
         </div>
@@ -45,7 +45,7 @@ export default async function TagPage({ params }: TagPageProps) {
 
       <section className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
         {projects.map((project) => (
-          <MicroProjectCard key={project.slug} project={project} />
+          <MicroProjectCard href={`/tools/${project.slug}`} key={project.slug} project={project} />
         ))}
       </section>
     </main>

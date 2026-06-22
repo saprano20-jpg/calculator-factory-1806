@@ -1,20 +1,20 @@
 import { NextResponse } from "next/server";
-import { getMicroProjectBySlug, buildPdfPages } from "@/lib/microprojects";
+import { buildPdfPages, getMicroProjectBySlug } from "@/lib/microprojects";
 import { createSimplePdf } from "@/lib/simple-pdf";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-type ProjectPdfRouteProps = {
+type ToolPdfRouteProps = {
   params: Promise<{ slug: string }>;
 };
 
-export async function GET(_request: Request, { params }: ProjectPdfRouteProps) {
+export async function GET(_request: Request, { params }: ToolPdfRouteProps) {
   const { slug } = await params;
   const project = getMicroProjectBySlug(slug);
 
   if (!project) {
-    return NextResponse.json({ error: "Микропроект не найден" }, { status: 404 });
+    return NextResponse.json({ error: "Калькулятор не найден" }, { status: 404 });
   }
 
   const pdf = await createSimplePdf(buildPdfPages(project));
@@ -22,7 +22,7 @@ export async function GET(_request: Request, { params }: ProjectPdfRouteProps) {
   return new NextResponse(new Uint8Array(pdf), {
     headers: {
       "Cache-Control": "no-store",
-      "Content-Disposition": `attachment; filename="${project.slug}.pdf"`,
+      "Content-Disposition": `attachment; filename="${project.slug}-formula.pdf"`,
       "Content-Type": "application/pdf"
     }
   });

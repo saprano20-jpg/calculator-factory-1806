@@ -1,9 +1,6 @@
 import { z } from "zod";
-import businessIdeaProjects from "@/data/microprojects/business-ideas.json";
 import calculatorProjects from "@/data/microprojects/calculators.json";
-import checklistProjects from "@/data/microprojects/checklists.json";
-import directoryProjects from "@/data/microprojects/directories.json";
-import documentGeneratorProjects from "@/data/microprojects/document-generators.json";
+import { calculatorGroups } from "@/lib/calculator-groups";
 
 const contentBlockSchema = z.object({
   type: z.enum(["fit", "usage", "solution", "list", "steps"]),
@@ -56,34 +53,19 @@ const calculatorFieldSchema = z.object({
     .optional()
 });
 
-const documentFieldSchema = z.object({
-  name: z.string().min(1),
-  inputType: z.enum(["text", "textarea"]),
-  label: z.string().min(1),
-  placeholder: z.string().optional()
+const toolSchema = z.object({
+  type: z.literal("calculator"),
+  fields: z.array(calculatorFieldSchema).min(1),
+  formula: z.string().min(1),
+  resultText: z.string().min(1),
+  resultFormat: z.enum(["integer", "decimal", "money"]).default("decimal")
 });
-
-const toolSchema = z.discriminatedUnion("type", [
-  z.object({
-    type: z.literal("calculator"),
-    fields: z.array(calculatorFieldSchema).min(1),
-    formula: z.string().min(1),
-    resultText: z.string().min(1),
-    resultFormat: z.enum(["integer", "decimal", "money"]).default("decimal")
-  }),
-  z.object({
-    type: z.literal("document-generator"),
-    resultTitle: z.string().min(1),
-    fields: z.array(documentFieldSchema).min(1),
-    template: z.string().min(1)
-  })
-]);
 
 const microProjectSchema = z.object({
   slug: z.string().min(1),
   title: z.string().min(1),
   description: z.string().min(1),
-  projectType: z.enum(["business-idea", "calculator", "document-generator", "checklist", "template", "directory", "guide", "affiliate"]),
+  projectType: z.literal("calculator"),
   category: z.string().min(1),
   tags: z.array(z.string().min(1)).min(1),
   seoTitle: z.string().min(1),
@@ -95,50 +77,28 @@ const microProjectSchema = z.object({
   pdfProduct: pdfProductSchema,
   faq: z.array(faqSchema),
   relatedItems: z.array(z.string().min(1)),
-  tool: toolSchema.optional()
+  tool: toolSchema
 });
 
 const microProjectListSchema = z.array(microProjectSchema);
 
 export type MicroProject = z.infer<typeof microProjectSchema>;
-export type MicroProjectTool = NonNullable<MicroProject["tool"]>;
-export type CalculatorTool = Extract<MicroProjectTool, { type: "calculator" }>;
-export type DocumentGeneratorTool = Extract<MicroProjectTool, { type: "document-generator" }>;
+export type MicroProjectTool = MicroProject["tool"];
+export type CalculatorTool = MicroProjectTool;
 
-type ProjectFile = {
-  source: string;
-  items: unknown;
-};
-
-const projectFiles: ProjectFile[] = [
-  { source: "business-ideas.json", items: businessIdeaProjects },
-  { source: "calculators.json", items: calculatorProjects },
-  { source: "document-generators.json", items: documentGeneratorProjects },
-  { source: "checklists.json", items: checklistProjects },
-  { source: "directories.json", items: directoryProjects }
-];
-
-function parseProjectFile(file: ProjectFile): MicroProject[] {
-  return microProjectListSchema.parse(file.items);
-}
-
-export const microProjects = projectFiles.flatMap(parseProjectFile);
+export const microProjects = microProjectListSchema.parse(calculatorProjects);
 
 const duplicateSlug = microProjects
   .map((project) => project.slug)
   .find((slug, index, slugs) => slugs.indexOf(slug) !== index);
 
 if (duplicateSlug) {
-  throw new Error(`Duplicate microproject slug: ${duplicateSlug}`);
+  throw new Error(`Duplicate calculator slug: ${duplicateSlug}`);
 }
 
-export const categoryLabels: Record<string, string> = {
-  "business-ideas": "Бизнес-идеи",
-  calculators: "Калькуляторы",
-  documents: "Генераторы документов",
-  checklists: "Чек-листы",
-  templates: "Шаблоны"
-};
+export const categoryLabels: Record<string, string> = Object.fromEntries(
+  calculatorGroups.map((group) => [group.slug, group.title])
+);
 
 export function getCategoryLabel(slug: string) {
   return categoryLabels[slug] ?? slug;
@@ -161,15 +121,17 @@ export function getProjectsByTag(tag: string) {
 }
 
 export function getToolProjects() {
-  return microProjects.filter((project) => project.tool);
+  return microProjects;
 }
 
 export function getProductProjects() {
-  return microProjects.filter((project) => project.pdfProduct);
+  return [];
 }
 
 export function getCategorySlugs() {
-  return Array.from(new Set(microProjects.map((project) => project.category))).sort();
+  return calculatorGroups
+    .map((group) => group.slug)
+    .filter((slug) => getProjectsByCategory(slug).length > 0);
 }
 
 export function getTagSlugs() {
@@ -196,21 +158,13 @@ export function getRelatedProjects(project: MicroProject, limit = 3) {
 }
 
 export function getPrimaryProjectPath(project: MicroProject) {
-  if (project.tool) {
-    return `/tools/${project.slug}`;
-  }
-
-  if (project.projectType === "template") {
-    return `/product/${project.slug}`;
-  }
-
-  return `/projects/${project.slug}`;
+  return `/tools/${project.slug}`;
 }
 
 export function getMicroProjectBreadcrumbs(project: MicroProject, currentPath: string) {
   return [
     { name: "Главная", item: "/" },
-    { name: "Проекты", item: "/projects" },
+    { name: "Все калькуляторы", item: "/tools" },
     { name: getCategoryLabel(project.category), item: `/category/${project.category}` },
     { name: project.title, item: currentPath }
   ];
@@ -251,21 +205,21 @@ export function buildBreadcrumbJsonLd(baseUrl: string, breadcrumbs: Array<{ name
 export function buildWebPageJsonLd(baseUrl: string, project: MicroProject, path: string) {
   return {
     "@context": "https://schema.org",
-    "@type": project.tool ? "SoftwareApplication" : "Article",
+    "@type": "SoftwareApplication",
     name: project.title,
     headline: project.title,
     description: project.description,
     url: `${baseUrl}${path}`,
     keywords: project.keywords.join(", "),
-    applicationCategory: project.tool ? "BusinessApplication" : undefined,
-    offers: project.pdfProduct
-      ? {
-          "@type": "Offer",
-          price: project.pdfProduct.price,
-          priceCurrency: project.pdfProduct.currency,
-          url: `${baseUrl}/product/${project.slug}`
-        }
-      : undefined
+    applicationCategory: "CalculatorApplication",
+    operatingSystem: "Web",
+    isAccessibleForFree: true,
+    offers: {
+      "@type": "Offer",
+      price: "0",
+      priceCurrency: "USD",
+      url: `${baseUrl}/tools/${project.slug}`
+    }
   };
 }
 
@@ -277,14 +231,14 @@ export function buildProductJsonLd(baseUrl: string, project: MicroProject) {
     description: project.pdfProduct.description,
     brand: {
       "@type": "Brand",
-      name: "MicroProject Factory"
+      name: "Calculator Factory"
     },
     offers: {
       "@type": "Offer",
       price: project.pdfProduct.price,
       priceCurrency: project.pdfProduct.currency,
       availability: "https://schema.org/InStock",
-      url: `${baseUrl}/checkout?product=${project.slug}`
+      url: `${baseUrl}/tools/${project.slug}`
     }
   };
 }
@@ -293,15 +247,20 @@ export function buildPdfPages(project: MicroProject) {
   const lines = [
     project.description,
     "",
-    "Ключевые блоки:",
+    "Формула:",
+    project.tool.formula,
+    "",
+    "Поля калькулятора:",
+    ...project.tool.fields.map((field) => `- ${field.label}`),
+    "",
+    "Практические блоки:",
     ...project.contentBlocks.flatMap((block) => [block.title, ...block.items.map((item) => `- ${item}`)]),
     "",
-    "Монетизация:",
-    project.monetization.adSlot ? "- рекламный слот" : "",
-    project.monetization.affiliate ? "- партнерские ссылки" : "",
-    project.monetization.paidPdf ? "- платный PDF-продукт" : "",
-    project.monetization.donation ? "- донат / Boosty" : "",
-    project.monetization.telegramCta ? "- Telegram CTA" : ""
+    "Монетизация страницы:",
+    project.monetization.adSlot ? "- рекламный блок" : "",
+    project.monetization.affiliate ? "- партнерский слот" : "",
+    project.monetization.paidPdf ? "- PDF-таблица формул" : "",
+    project.monetization.telegramCta ? "- email-подписка" : ""
   ].filter(Boolean);
 
   return [

@@ -4,7 +4,7 @@ type AdSlotProps = {
   label?: string;
 };
 
-export function AdSlot({ label = "Рекламный слот" }: AdSlotProps) {
+export function AdSlot({ label = "Рекламный блок Calculator Factory" }: AdSlotProps) {
   return (
     <aside className="surface-card flex items-center justify-between gap-4 p-5 text-sm text-[#526266]">
       <div className="flex items-center gap-3">
@@ -13,11 +13,11 @@ export function AdSlot({ label = "Рекламный слот" }: AdSlotProps) {
         </span>
         <div>
           <p className="font-bold text-[#101314]">{label}</p>
-          <p>Место под партнерский баннер, CPA-оффер или нативную рекомендацию.</p>
+          <p>Место под баннер, CPA-оффер, сервис для расчетов, финансовый продукт или нативную рекомендацию.</p>
         </div>
       </div>
       <span className="hidden rounded-md border border-dashed border-black/20 px-3 py-2 font-bold uppercase tracking-normal text-[#667275] sm:block">
-        728 x 90
+        ad slot
       </span>
     </aside>
   );

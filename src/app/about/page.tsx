@@ -1,35 +1,27 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, BarChart3, CheckCircle2, FileText, ShieldCheck, Target } from "lucide-react";
+import { ArrowRight, Calculator, FileDown, Megaphone, Search } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "О проекте",
-  description:
-    "Бизнес по бюджету помогает выбрать бизнес-идею под капитал, город, опыт и время, а затем получить понятный PDF-план запуска."
+  title: "О проекте Calculator Factory",
+  description: "Calculator Factory - нишевый SEO-проект с бесплатными онлайн-калькуляторами, формулами и PDF-таблицами."
 };
-
-const principles = [
-  "Подбор должен начинаться с бюджета, времени и реальных ограничений пользователя.",
-  "Бизнес-идея должна иметь понятную экономику: инвестиции, прибыль, окупаемость и риски.",
-  "Первый запуск лучше делать через проверку спроса, а не через большие необратимые расходы.",
-  "PDF-план нужен как рабочий документ: чек-лист, первые действия, расходы и риски."
-];
 
 const sections = [
   {
-    icon: Target,
-    title: "Что делает сервис",
-    text: "Сервис сопоставляет бюджет, страну, город, опыт и доступные часы в неделю с каталогом бизнес-идей. Пользователь получает варианты, которые реалистичнее подходят под его стартовые условия."
+    icon: Calculator,
+    title: "Калькуляторы вместо статей",
+    text: "Каждая страница дает интерактивный расчет, формулу, пояснения и FAQ, а не только информационный текст."
   },
   {
-    icon: BarChart3,
-    title: "Как устроен подбор",
-    text: "Алгоритм учитывает диапазон инвестиций, сложность, окупаемость, потенциальную прибыль и формат запуска. Это не гарантия результата, а практичный фильтр для первичного выбора ниши."
+    icon: Search,
+    title: "SEO по задачам",
+    text: "Каталог строится вокруг конкретных поисковых интентов: посчитать маржу, расход материалов, калории, топливо или платеж."
   },
   {
-    icon: FileText,
-    title: "Зачем нужны PDF-планы",
-    text: "PDF-планы превращают идею в последовательность действий: расходы, 30-дневный план, чек-лист запуска, риски и ориентир по окупаемости."
+    icon: Megaphone,
+    title: "Монетизация",
+    text: "На страницах предусмотрены рекламные блоки, affiliate slot, email-подписка и CTA на PDF-таблицу формул."
   }
 ];
 
@@ -40,22 +32,21 @@ export default function AboutPage() {
         <div>
           <p className="text-sm font-black uppercase tracking-normal text-[#667275]">О проекте</p>
           <h1 className="mt-3 font-display text-4xl font-black leading-tight sm:text-6xl">
-            Бизнес по бюджету помогает выбрать идею без лишнего шума
+            Calculator Factory - отдельный каталог онлайн-калькуляторов
           </h1>
         </div>
         <div className="surface-card p-5">
           <p className="text-lg leading-8 text-[#526266]">
-            Мы создаем SaaS для предпринимателей, которые хотят понять, какой бизнес можно открыть с их капиталом,
-            городом, опытом и временем. Главная цель проекта - сократить хаос на старте и дать понятный следующий шаг.
+            Проект помогает быстро решать прикладные задачи: бизнес-расчеты, финансы, стройка, здоровье, дом и авто. Все страницы генерируются из JSON и работают как самостоятельные SEO-лендинги.
           </p>
           <div className="mt-5 flex flex-col gap-3 sm:flex-row">
-            <Link className="primary-button" href="/#podbor">
-              Подобрать бизнес
+            <Link className="primary-button" href="/tools">
+              Открыть калькуляторы
               <ArrowRight size={16} aria-hidden />
             </Link>
-            <Link className="secondary-button" href="/product">
-              PDF бизнес-планы
-              <FileText size={16} aria-hidden />
+            <Link className="secondary-button" href="/category/finance">
+              Финансовые расчеты
+              <FileDown size={16} aria-hidden />
             </Link>
           </div>
         </div>
@@ -75,21 +66,6 @@ export default function AboutPage() {
             </article>
           );
         })}
-      </section>
-
-      <section className="soft-panel grid gap-5 rounded-md p-5 sm:p-6">
-        <div className="flex items-center gap-3">
-          <ShieldCheck className="text-[#0f6b47]" size={24} aria-hidden />
-          <h2 className="font-display text-3xl font-black">Принципы продукта</h2>
-        </div>
-        <div className="grid gap-3 md:grid-cols-2">
-          {principles.map((principle) => (
-            <div className="flex gap-3 rounded-md border border-black/10 bg-white/64 p-4" key={principle}>
-              <CheckCircle2 className="mt-0.5 shrink-0 text-[#0f6b47]" size={18} aria-hidden />
-              <p className="text-sm leading-6 text-[#415054]">{principle}</p>
-            </div>
-          ))}
-        </div>
       </section>
     </main>
   );
